@@ -103,7 +103,7 @@ class sender():
                             (client_id))
                 kreds = cur.fetchone()
 
-                if (len(client) == 0):
+                if (not client):
                     # Отправка в YC, что абонента либо нет, лиюо заблочен
                     cur.execute("select * from clients where id = %s", 
                             (client_id))
@@ -115,7 +115,7 @@ class sender():
                         self.logger.error(f"Not exist client. Ignore")
                     break
 
-                if (len(kreds) == 0):
+                if (not kreds):
                     # Отправка в YC, что нет возможности доставить
                     self.logger.error(f"Not exist whatsapp kreds or whatsap in qr state")
                     await yc.sendResponse(client['token'], message['yc_id'], 16)
