@@ -1,0 +1,219 @@
+2023-11-17 11:31:49,031 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:49,056 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:50,057 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:50,074 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:51,080 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:51,097 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:52,104 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:52,121 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:53,135 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:53,152 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:54,158 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:54,174 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:55,188 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:55,205 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:56,214 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:56,231 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:57,234 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:57,251 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:58,258 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:58,276 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:31:59,290 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:31:59,306 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:32:00,315 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:00,332 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:32:01,345 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:01,362 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:32:02,374 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:02,376 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:32:03,377 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:03,380 ERROR    [                   start():45 ] Error. Exception: This event loop is already running
+2023-11-17 11:32:54,973 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:54,979 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:32:55,988 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:56,004 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:32:57,018 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:57,021 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:32:58,024 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:58,041 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:32:59,046 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:32:59,064 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:33:00,075 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:33:00,078 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:33:01,088 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:33:01,104 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:33:02,116 INFO     [                   start():20 ] Start sender.py
+2023-11-17 11:33:02,132 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:24,358 INFO     [                   start():18 ] Start sender.py
+2023-11-17 11:34:24,364 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:25,376 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:26,388 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:27,393 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:28,424 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:29,450 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:30,480 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:34:31,501 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:35:00,451 INFO     [                   start():18 ] Start sender.py
+2023-11-17 11:35:00,474 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:35:03,563 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:35:06,648 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:35:09,716 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:35:12,820 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:35:15,857 ERROR    [                   start():45 ] Exception: This event loop is already running
+2023-11-17 11:37:35,351 INFO     [                   start():18 ] Start sender.py
+2023-11-17 11:37:35,382 ERROR    [                   start():46 ] Exception: This event loop is already running
+2023-11-17 11:37:38,406 ERROR    [                   start():46 ] Exception: This event loop is already running
+2023-11-17 11:37:41,433 ERROR    [                   start():46 ] Exception: This event loop is already running
+2023-11-17 11:37:44,502 ERROR    [                   start():46 ] Exception: This event loop is already running
+2023-11-17 11:37:47,562 ERROR    [                   start():46 ] Exception: This event loop is already running
+2023-11-17 11:40:12,314 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:40:12,336 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:28,930 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:40:28,960 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:33,007 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:37,066 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:41,123 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:45,182 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:49,219 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:53,253 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:40:57,314 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:01,376 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:04,888 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:41:04,894 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:15,020 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:25,131 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:31,741 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:41:31,747 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:41,855 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:41:51,908 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:42:08,296 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:42:08,316 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:42:18,399 ERROR    [                   start():47 ] Exception: This event loop is already running
+2023-11-17 11:43:39,691 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:43:39,714 ERROR    [                   start():48 ] Exception: This event loop is already running
+2023-11-17 11:43:49,824 ERROR    [                   start():48 ] Exception: This event loop is already running
+2023-11-17 11:44:32,209 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:44:32,239 ERROR    [                   start():49 ] Exception: This event loop is already running
+2023-11-17 11:44:42,317 ERROR    [                   start():49 ] Exception: This event loop is already running
+2023-11-17 11:44:52,395 ERROR    [                   start():49 ] Exception: This event loop is already running
+2023-11-17 11:45:02,477 ERROR    [                   start():49 ] Exception: This event loop is already running
+2023-11-17 11:45:12,567 ERROR    [                   start():49 ] Exception: This event loop is already running
+2023-11-17 11:45:22,653 ERROR    [                   start():49 ] Exception: This event loop is already running
+2023-11-17 11:45:27,683 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:45:27,706 ERROR    [                   start():48 ] Exception: This event loop is already running
+2023-11-17 11:45:37,851 ERROR    [                   start():48 ] Exception: This event loop is already running
+2023-11-17 11:46:39,243 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:46:39,254 ERROR    [                   start():48 ] Exception: This event loop is already running
+2023-11-17 11:46:49,362 ERROR    [                   start():48 ] Exception: This event loop is already running
+2023-11-17 11:47:47,886 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:51:26,906 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:52:18,522 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:52:38,556 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:52:49,135 INFO     [                   start():19 ] Start sender.py
+2023-11-17 11:53:36,052 INFO     [                   start():19 ] Start sender.py
+2023-11-17 12:00:55,545 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:01:53,785 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:02:47,840 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:04:00,955 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:04:55,758 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:06:18,682 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:09:47,094 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:10:27,623 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:10:40,867 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:11:48,430 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:12:10,846 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:13:06,405 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:13:06,433 ERROR    [               startMain():75 ] Exception: This event loop is already running
+2023-11-17 12:14:07,675 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:15:11,127 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:15:37,739 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:15:59,228 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:16:15,462 INFO     [                   start():21 ] Start sender.py
+2023-11-17 12:19:40,050 ERROR    [               startMain():72 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:40,071 ERROR    [               startAdds():99 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:42,060 ERROR    [               startMain():72 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:42,108 ERROR    [               startAdds():99 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:44,092 ERROR    [               startMain():72 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:44,124 ERROR    [               startAdds():99 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:46,125 ERROR    [               startMain():72 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:19:46,141 ERROR    [               startAdds():99 ] Exception: 'sender' object has no attribute 'loop'
+2023-11-17 12:41:05,703 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:41:05,728 ERROR    [               work_main():149] Exception: (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s and unix_timestamp(now()) < timeto' at line 1")
+2023-11-17 12:41:05,728 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:07,731 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:09,747 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:11,779 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:13,782 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:15,823 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:17,847 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:19,875 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:21,898 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:23,911 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:25,971 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:27,979 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:30,004 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:41:32,037 INFO     [               work_adds():155] [adds] work with client 1
+2023-11-17 12:42:17,577 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:42:17,586 ERROR    [               work_main():150] Exception: cannot access local variable 'wapi' where it is not associated with a value
+2023-11-17 12:42:17,586 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:42:19,588 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:42:21,615 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:42:23,646 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:42:25,672 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:02,716 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:43:02,721 ERROR    [               work_main():150] Exception: wapi.__init__() takes 1 positional argument but 2 were given
+2023-11-17 12:43:02,721 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:04,745 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:06,767 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:08,817 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:10,825 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:54,322 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:43:54,336 ERROR    [               work_main():150] Exception: 'instance'
+2023-11-17 12:43:54,336 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:56,344 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:43:58,356 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:44:00,392 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:44:02,429 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:44:04,447 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:44:06,476 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:44:39,040 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:44:39,047 ERROR    [               work_main():151] Exception: 'instance'
+2023-11-17 12:44:39,048 INFO     [               work_adds():157] [adds] work with client 1
+2023-11-17 12:44:41,046 INFO     [               work_adds():157] [adds] work with client 1
+2023-11-17 12:44:43,052 INFO     [               work_adds():157] [adds] work with client 1
+2023-11-17 12:44:45,074 INFO     [               work_adds():157] [adds] work with client 1
+2023-11-17 12:44:57,283 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:44:57,299 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:44:59,292 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:44:59,311 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:45:01,323 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:45:01,328 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 12:45:03,349 INFO     [               work_main():109] [main] work with client 1
+2023-11-17 12:45:03,353 INFO     [               work_adds():156] [adds] work with client 1
+2023-11-17 13:06:12,552 INFO     [               work_main():111] [main] work with client 1
+2023-11-17 13:06:12,558 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:14,185 ERROR    [               work_main():189] Exception: (1265, "Data truncated for column 'wa_id' at row 1")
+2023-11-17 13:06:14,552 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:16,558 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:18,563 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:20,576 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:22,591 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:24,602 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:26,601 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:28,598 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:30,642 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:32,667 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:34,698 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:36,718 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:38,742 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:40,770 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:42,802 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:06:44,829 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:07:22,972 INFO     [               work_main():111] [main] work with client 1
+2023-11-17 13:07:23,000 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:07:24,619 ERROR    [               work_main():189] Exception: 'yclients' object has no attribute 'runTaskGet'
+2023-11-17 13:08:16,234 INFO     [               work_main():111] [main] work with client 1
+2023-11-17 13:08:16,263 INFO     [               work_adds():195] [adds] work with client 1
+2023-11-17 13:19:51,385 INFO     [               startMain():28 ] Start main sender thread
+2023-11-17 13:19:51,411 INFO     [               startAdds():55 ] Start adds sender thread
+2023-11-17 13:20:03,552 INFO     [               work_main():86 ] [main] work with client 1
