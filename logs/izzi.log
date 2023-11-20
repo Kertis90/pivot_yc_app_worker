@@ -217,3 +217,9 @@
 2023-11-17 13:19:51,385 INFO     [               startMain():28 ] Start main sender thread
 2023-11-17 13:19:51,411 INFO     [               startAdds():55 ] Start adds sender thread
 2023-11-17 13:20:03,552 INFO     [               work_main():86 ] [main] work with client 1
+2023-11-20 15:54:37,736 INFO     [               startMain():28 ] Start main sender thread
+2023-11-20 15:54:37,748 INFO     [               startAdds():55 ] Start adds sender thread
+2023-11-20 15:54:37,752 INFO     [               work_main():86 ] [main] work with client 2
+2023-11-20 15:54:39,911 INFO     [               work_main():162] [main] end work with client 2
+2023-11-20 15:56:26,882 INFO     [               work_main():86 ] [main] work with client 2
+2023-11-20 15:56:29,509 INFO     [               work_main():162] [main] end work with client 2
