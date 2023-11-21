@@ -36,7 +36,7 @@ class sender():
                                     charset='utf8mb4',
                                     cursorclass=pymysql.cursors.DictCursor)
                 cur = con.cursor()
-                cur.execute("select client_id from messages where status = 0 group by 1")
+                cur.execute("select client_id from messages where status = 0 and client_id in (select client_id from wapi_kreds where status = 1) group by 1")
                 clients = cur.fetchall()
                 for c in clients:
                     if (c['client_id'] not in self.clients_in_work_main):
@@ -66,7 +66,7 @@ class sender():
                                     charset='utf8mb4',
                                     cursorclass=pymysql.cursors.DictCursor)
                 cur = con.cursor()
-                cur.execute("select client_id from messages where status = 100 group by 1")
+                cur.execute("select client_id from messages where status = 100 and client_id in (select client_id from wapi_kreds where status = 1) group by 1")
                 clients = cur.fetchall()
                 for c in clients:
                     if (c['client_id'] not in self.clients_in_work_adds):
