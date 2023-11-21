@@ -47,8 +47,11 @@ class sender():
                 await asyncio.sleep(self.timeout_main)
             except Exception as e:
                 self.logger.error(f"Exception: {e}")
-                cur.close()
-                con.close()
+                try:
+                    cur.close()
+                    con.close()
+                except Exception as e:
+                    pass
                 await asyncio.sleep(self.timeout_main)
 
     async def startAdds(self):
@@ -74,8 +77,11 @@ class sender():
                 await asyncio.sleep(self.timeout_adds)
             except Exception as e:
                 self.logger.error(f"Exception: {e}")
-                cur.close()
-                con.close()
+                try:
+                    cur.close()
+                    con.close()
+                except Exception as e:
+                    pass
                 await asyncio.sleep(self.timeout_adds)
 
     async def work_main(self, client_id):
