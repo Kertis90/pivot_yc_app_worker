@@ -119,12 +119,20 @@ class sender():
                         await yc.sendResponse(client['token'], message['yc_id'], 52)
                     else:
                         self.logger.error(f"Not exist client. Ignore")
+
+                    cur.close()
+                    con.close()
+                    self.clients_in_work_main.remove(client_id)
                     break
 
                 if (not kreds):
                     # Отправка в YC, что нет возможности доставить
                     self.logger.error(f"Not exist whatsapp kreds or whatsap in qr state")
                     await yc.sendResponse(client['token'], message['yc_id'], 16)
+
+                    cur.close()
+                    con.close()
+                    self.clients_in_work_main.remove(client_id)
                     break
 
                 # Сама отправка
@@ -169,6 +177,12 @@ class sender():
                 break
             except Exception as e:
                 self.logger.error(f"Exception: {e}")
+                try:
+                    self.clients_in_work_main.remove(client_id)
+                    cur.close()
+                    con.close()
+                except Exception as e:
+                    pass
                 break
 
     async def work_adds(self, client_id):
@@ -206,12 +220,20 @@ class sender():
                         await yc.sendResponse(client['token'], message['yc_id'], 52)
                     else:
                         self.logger.error(f"Not exist client. Ignore")
+
+                    cur.close()
+                    con.close()
+                    self.clients_in_work_adds.remove(client_id)
                     break
 
                 if (len(kreds) == 0):
                     # Отправка в YC, что нет возможности доставить
                     self.logger.error(f"Not exist whatsapp kreds or whatsap in qr state")
                     await yc.sendResponse(client['token'], message['yc_id'], 16)
+
+                    cur.close()
+                    con.close()
+                    self.clients_in_work_adds.remove(client_id)
                     break
 
                 # Сама отправка
@@ -253,9 +275,17 @@ class sender():
                 cur.close()
                 con.close()
                 self.logger.info(f"[adds] end work with client {client_id}")
+
+                self.clients_in_work_adds.remove(client_id)
                 break
             except Exception as e:
                 self.logger.error(f"Exception: {e}")
+                try:
+                    self.clients_in_work_adds.remove(client_id)
+                    cur.close()
+                    con.close()
+                except Exception as e:
+                    pass
                 break
 
 
