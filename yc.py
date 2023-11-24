@@ -9,10 +9,11 @@ class yclients():
 
     async def sendResponse(self, token, yc_id, status_code):
         url = f"https://yclients.com/smsprovider/status/callback/{token}"
-        data = {
+        data = []
+        data.append ({
             'id': yc_id,
             'status': status_code
-        }
+        })
         response = await self.runTask(url, data, 2)
         return response
 
