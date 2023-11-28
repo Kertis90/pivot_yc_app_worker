@@ -46,12 +46,7 @@ class sender():
                 con.close()
                 await asyncio.sleep(self.timeout_main)
             except Exception as e:
-                self.logger.error(f"Exception: {e}")
-                try:
-                    cur.close()
-                    con.close()
-                except Exception as e:
-                    pass
+                self.logger.error(f"Exception main: {e}")
                 await asyncio.sleep(self.timeout_main)
 
     async def startAdds(self):
@@ -76,12 +71,7 @@ class sender():
                 con.close()
                 await asyncio.sleep(self.timeout_adds)
             except Exception as e:
-                self.logger.error(f"Exception: {e}")
-                try:
-                    cur.close()
-                    con.close()
-                except Exception as e:
-                    pass
+                self.logger.error(f"Exception adds: {e}")
                 await asyncio.sleep(self.timeout_adds)
 
     async def work_main(self, client_id):
@@ -160,14 +150,14 @@ class sender():
                                     ("Unknown error", message['id']))
                         con.commit()
                         await yc.sendResponse(client['token'], message['yc_id'], 2)
-                        break
+                        # break
                 else:
                     # Неизвестная ошибка, отправляем в YC ответ
                     cur.execute("update messages set status = 3, reason = %s where id = %s", 
                                 ("Unknown error", message['id']))
                     con.commit()
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
-                    break
+                    # break
 
                 # Закрываем сессию и чистим список клиентов для отправки
                 self.clients_in_work_main.remove(client_id)
@@ -179,8 +169,6 @@ class sender():
                 self.logger.error(f"Exception: {e}")
                 try:
                     self.clients_in_work_main.remove(client_id)
-                    cur.close()
-                    con.close()
                 except Exception as e:
                     pass
                 break
@@ -210,7 +198,7 @@ class sender():
                             (client_id))
                 kreds = cur.fetchone()
 
-                if (len(client) == 0):
+                if (not client):
                     # Отправка в YC, что абонента либо нет, лиюо заблочен
                     cur.execute("select * from clients where id = %s", 
                             (client_id))
@@ -226,7 +214,7 @@ class sender():
                     self.clients_in_work_adds.remove(client_id)
                     break
 
-                if (len(kreds) == 0):
+                if (not kreds):
                     # Отправка в YC, что нет возможности доставить
                     self.logger.error(f"Not exist whatsapp kreds or whatsap in qr state")
                     await yc.sendResponse(client['token'], message['yc_id'], 16)
@@ -261,14 +249,12 @@ class sender():
                                     ("Unknown error", message['id']))
                         con.commit()
                         await yc.sendResponse(client['token'], message['yc_id'], 2)
-                        break
                 else:
                     # Неизвестная ошибка, отправляем в YC ответ
                     cur.execute("update messages set status = 3, reason = %s where id = %s", 
                                 ("Unknown error", message['id']))
                     con.commit()
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
-                    break
 
                 # Закрываем сессию и чистим список клиентов для отправки
                 self.clients_in_work_main.remove(client_id)
@@ -282,8 +268,6 @@ class sender():
                 self.logger.error(f"Exception: {e}")
                 try:
                     self.clients_in_work_adds.remove(client_id)
-                    cur.close()
-                    con.close()
                 except Exception as e:
                     pass
                 break
