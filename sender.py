@@ -257,12 +257,10 @@ class sender():
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
 
                 # Закрываем сессию и чистим список клиентов для отправки
-                self.clients_in_work_main.remove(client_id)
+                self.clients_in_work_adds.remove(client_id)
                 cur.close()
                 con.close()
                 self.logger.info(f"[adds] end work with client {client_id}")
-
-                self.clients_in_work_adds.remove(client_id)
                 break
             except Exception as e:
                 self.logger.error(f"Exception: {e}")
