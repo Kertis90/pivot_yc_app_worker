@@ -148,9 +148,9 @@ class sender():
                     else:
                         # Нет whatsap, отправляем в YC ответ
                         cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                    ("Unknown error", message['id']))
+                                    ("Not exist whatsap", message['id']))
                         con.commit()
-                        self.logger.error(f"Unknown error. Exception: {e}")
+                        self.logger.debug(f"Not exist whatsap")
                         await yc.sendResponse(client['token'], message['yc_id'], 2)
                         # break
                 else:
@@ -158,6 +158,7 @@ class sender():
                     cur.execute("update messages set status = 3, reason = %s where id = %s", 
                                 ("Unknown error", message['id']))
                     con.commit()
+                    self.logger.error(f"Unknown error")
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
                     # break
 
