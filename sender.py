@@ -128,6 +128,7 @@ class sender():
                 # Сама отправка
                 wap = wapi(**{"instance": kreds['instance'], "token": kreds['token']})
                 check = await wap.CheckWhatsapp(message['phone'])
+                self.logger.debug(f"Result send: {check}")
                 if "existsWhatsapp" in check:
                     if (check['existsWhatsapp']):
                         # Есть whatsap, высылаем сообщение
@@ -149,6 +150,7 @@ class sender():
                         cur.execute("update messages set status = 3, reason = %s where id = %s", 
                                     ("Unknown error", message['id']))
                         con.commit()
+                        self.logger.error(f"Unknown error. Exception: {e}")
                         await yc.sendResponse(client['token'], message['yc_id'], 2)
                         # break
                 else:
