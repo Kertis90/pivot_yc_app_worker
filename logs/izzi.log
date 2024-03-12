@@ -223,3 +223,130 @@
 2023-11-20 15:54:39,911 INFO     [               work_main():162] [main] end work with client 2
 2023-11-20 15:56:26,882 INFO     [               work_main():86 ] [main] work with client 2
 2023-11-20 15:56:29,509 INFO     [               work_main():162] [main] end work with client 2
+2024-03-12 12:01:40,529 INFO     [               startMain():28 ] Start main sender thread
+2024-03-12 12:01:40,553 INFO     [               startAdds():53 ] Start adds sender thread
+2024-03-12 12:03:19,522 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:19,535 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:21,554 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:21,573 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:23,588 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:23,636 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:25,598 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:25,616 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:27,642 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:27,648 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:29,664 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:29,684 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:31,696 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:31,718 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:33,724 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:33,744 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:35,758 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:35,763 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:37,791 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:37,827 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:39,822 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:39,844 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:41,869 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:41,874 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:43,888 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:43,905 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:45,921 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:45,950 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:47,941 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:47,963 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:49,986 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:49,990 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:52,002 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:52,015 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:54,002 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:54,008 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:56,031 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:56,035 ERROR    [               work_main():109] Client in block
+2024-03-12 12:03:58,046 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:03:58,051 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:00,039 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:00,066 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:02,076 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:02,081 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:04,082 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:04,085 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:06,080 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:06,085 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:08,094 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:08,099 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:10,088 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:10,093 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:12,093 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:12,098 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:14,110 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:14,115 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:16,123 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:16,129 ERROR    [               work_main():109] Client in block
+2024-03-12 12:04:18,139 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:04:18,821 DEBUG    [               work_main():132] Result send: {'existsWhatsapp': True}
+2024-03-12 12:04:19,737 INFO     [               work_main():170] [main] end work with client 1
+2024-03-12 12:07:37,947 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:07:38,582 DEBUG    [               work_main():132] Result send: {'existsWhatsapp': False}
+2024-03-12 12:07:38,596 DEBUG    [               work_main():154] Not exist whatsap
+2024-03-12 12:07:39,105 INFO     [               work_main():170] [main] end work with client 1
+2024-03-12 12:09:18,605 INFO     [               startMain():28 ] Start main sender thread
+2024-03-12 12:09:18,611 INFO     [               startAdds():53 ] Start adds sender thread
+2024-03-12 12:09:36,732 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:36,736 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:38,746 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:38,763 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:40,764 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:40,782 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:42,787 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:42,791 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:44,794 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:44,813 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:46,793 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:46,794 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:48,815 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:48,833 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:50,848 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:50,874 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:52,867 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:52,871 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:54,890 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:54,897 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:56,898 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:56,901 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:09:58,903 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:09:58,907 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:10:00,904 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:10:00,908 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:10:02,900 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:10:02,903 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:10:04,911 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:10:04,928 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:10:06,935 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:10:06,939 ERROR    [               work_main():176] Exception: '>' not supported between instances of 'str' and 'int'
+2024-03-12 12:10:10,181 INFO     [               startMain():28 ] Start main sender thread
+2024-03-12 12:10:10,207 INFO     [               startAdds():53 ] Start adds sender thread
+2024-03-12 12:10:10,231 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:10:10,255 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
+2024-03-12 12:10:11,374 INFO     [               work_main():173] [main] end work with client 1
+2024-03-12 12:11:25,023 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:11:25,027 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
+2024-03-12 12:11:25,947 INFO     [               work_main():173] [main] end work with client 1
+2024-03-12 12:12:42,302 INFO     [               startMain():28 ] Start main sender thread
+2024-03-12 12:12:42,308 INFO     [               startAdds():53 ] Start adds sender thread
+2024-03-12 12:12:46,319 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:12:46,324 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
+2024-03-12 12:12:47,304 INFO     [               work_main():173] [main] end work with client 1
+2024-03-12 12:12:59,468 INFO     [               startMain():28 ] Start main sender thread
+2024-03-12 12:12:59,473 INFO     [               startAdds():53 ] Start adds sender thread
+2024-03-12 12:13:05,536 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:13:05,551 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
+2024-03-12 12:13:06,519 INFO     [               work_main():173] [main] end work with client 1
+2024-03-12 12:13:21,722 INFO     [               startMain():28 ] Start main sender thread
+2024-03-12 12:13:21,748 INFO     [               startAdds():53 ] Start adds sender thread
+2024-03-12 12:13:31,835 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:13:32,513 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
+2024-03-12 12:13:33,432 INFO     [               work_main():173] [main] end work with client 1
+2024-03-12 12:16:33,611 INFO     [               work_main():83 ] [main] work with client 1
+2024-03-12 12:16:34,271 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
+2024-03-12 12:16:35,235 INFO     [               work_main():173] [main] end work with client 1

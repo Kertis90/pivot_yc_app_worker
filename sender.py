@@ -128,7 +128,10 @@ class sender():
 
                 # Сама отправка
                 wap = wapi(**{"instance": kreds['instance'], "token": kreds['token']})
-                check = await wap.CheckWhatsapp(message['phone'])
+                if (len(message['phone']) > 17):
+                    check = {'existsWhatsapp': True}
+                else:
+                    check = await wap.CheckWhatsapp(message['phone'])
                 self.logger.debug(f"Result send: {check}")
                 if "existsWhatsapp" in check:
                     if (check['existsWhatsapp']):

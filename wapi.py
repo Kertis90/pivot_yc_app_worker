@@ -10,7 +10,7 @@ class wapi():
     
     async def SendMessage(self, chat_id, message):
         if ( len(chat_id) > 22 ):
-            chat_id.replace("c", "g")
+            chat_id = chat_id.replace("c", "g")
         params = {
             "chatId": chat_id,
             "message": message
