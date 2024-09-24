@@ -350,3 +350,950 @@
 2024-03-12 12:16:33,611 INFO     [               work_main():83 ] [main] work with client 1
 2024-03-12 12:16:34,271 DEBUG    [               work_main():135] Result send: {'existsWhatsapp': True}
 2024-03-12 12:16:35,235 INFO     [               work_main():173] [main] end work with client 1
+2024-09-16 16:48:57,904 INFO     [               startMain():32 ] Start main sender thread
+2024-09-16 16:48:57,946 INFO     [               startAdds():58 ] Start adds sender thread
+2024-09-16 16:49:36,340 INFO     [               work_main():88 ] [main] work with client 1
+2024-09-16 16:49:37,131 DEBUG    [               work_main():140] Result send: {'existsWhatsapp': True}
+2024-09-16 16:49:37,913 INFO     [               work_main():178] [main] end work with client 1
+2024-09-24 12:43:59,794 INFO     [               startMain():32 ] Start main sender thread
+2024-09-24 12:43:59,815 INFO     [               startAdds():58 ] Start adds sender thread
+2024-09-24 13:09:36,872 INFO     [               startMain():33 ] Start main sender thread
+2024-09-24 13:09:36,908 INFO     [               startAdds():59 ] Start adds sender thread
+2024-09-24 13:09:47,017 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:09:47,041 ERROR    [               work_main():122] Client in block
+2024-09-24 13:09:49,031 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:09:49,053 ERROR    [               work_main():122] Client in block
+2024-09-24 13:09:51,046 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:09:51,074 ERROR    [               work_main():122] Client in block
+2024-09-24 13:09:53,069 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:09:53,069 ERROR    [               work_main():122] Client in block
+2024-09-24 13:09:55,104 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:09:55,118 ERROR    [               work_main():122] Client in block
+2024-09-24 13:09:57,158 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:10:09,786 INFO     [               startMain():33 ] Start main sender thread
+2024-09-24 13:10:09,820 INFO     [               startAdds():59 ] Start adds sender thread
+2024-09-24 13:10:09,822 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:10:09,826 ERROR    [               work_main():122] Client in block
+2024-09-24 13:10:11,863 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:10:11,869 ERROR    [               work_main():122] Client in block
+2024-09-24 13:10:13,894 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:10:13,910 ERROR    [               work_main():122] Client in block
+2024-09-24 13:10:15,911 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:10:15,927 ERROR    [               work_main():122] Client in block
+2024-09-24 13:10:17,928 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:10:17,938 ERROR    [               work_main():122] Client in block
+2024-09-24 13:17:14,623 INFO     [               startMain():33 ] Start main sender thread
+2024-09-24 13:17:14,669 INFO     [               startAdds():59 ] Start adds sender thread
+2024-09-24 13:17:14,687 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:14,703 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:16,727 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:16,742 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:18,752 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:18,768 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:20,762 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:20,778 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:22,787 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:22,806 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:24,841 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:24,859 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:26,846 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:26,861 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:28,887 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:28,887 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:30,899 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:30,904 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:32,933 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:32,938 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:34,945 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:34,945 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:36,964 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:36,964 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:38,962 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:38,967 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:17:41,000 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:17:41,020 ERROR    [               work_main():140] Exception: object of type 'int' has no len()
+2024-09-24 13:18:06,501 INFO     [               startMain():33 ] Start main sender thread
+2024-09-24 13:18:06,508 INFO     [               startAdds():59 ] Start adds sender thread
+2024-09-24 13:18:06,511 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:06,524 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:08,519 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:08,534 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:10,530 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:10,544 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:12,528 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:12,528 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:14,560 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:14,575 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:16,580 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:16,596 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:18,592 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:18,613 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:20,623 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:20,644 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:22,633 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:22,633 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:24,661 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:24,661 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:26,697 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:26,722 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:18:28,720 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:18:28,737 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:15,867 INFO     [               startMain():33 ] Start main sender thread
+2024-09-24 13:19:15,886 INFO     [               startAdds():59 ] Start adds sender thread
+2024-09-24 13:19:15,904 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:15,904 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:17,930 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:17,950 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:19,958 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:19,974 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:21,965 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:21,984 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:23,990 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:24,011 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:26,028 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:26,044 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:28,060 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:28,079 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:30,081 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:30,097 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:32,078 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:32,096 ERROR    [               work_main():140] Exception: 'tg'
+2024-09-24 13:19:36,103 INFO     [               startMain():33 ] Start main sender thread
+2024-09-24 13:19:36,121 INFO     [               startAdds():59 ] Start adds sender thread
+2024-09-24 13:19:36,124 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:36,124 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:38,139 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:38,139 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:40,160 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:40,190 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:42,194 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:42,209 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:44,207 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:44,224 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:46,219 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:46,245 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:48,260 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:48,276 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:50,296 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:50,296 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:52,328 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:52,343 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:54,355 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:54,370 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:56,370 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:56,386 ERROR    [               work_main():122] Client in block
+2024-09-24 13:19:58,365 INFO     [               work_main():89 ] [main] work with client 1
+2024-09-24 13:19:58,371 ERROR    [               work_main():122] Client in block
+2024-09-24 13:37:58,596 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:37:58,625 INFO     [               startAdds():60 ] Start adds sender thread
+2024-09-24 13:37:58,639 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:37:58,659 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:00,640 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:00,659 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:02,665 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:02,681 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:04,682 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:04,700 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:06,730 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:06,748 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:08,748 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:08,748 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:10,773 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:10,788 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:12,797 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:12,817 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:14,807 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:14,823 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:16,848 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:16,869 ERROR    [               work_main():123] Client in block
+2024-09-24 13:38:18,827 INFO     [               work_main():90 ] [main] work with client 1
+2024-09-24 13:38:18,842 ERROR    [               work_main():123] Client in block
+2024-09-24 13:47:00,297 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:47:00,319 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 13:47:00,319 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:00,319 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:47:00,330 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:47:00,330 DEBUG    [               work_main():143] Work with channel wa. Condition: 1
+2024-09-24 13:47:01,004 DEBUG    [               work_main():166] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 13:47:01,368 DEBUG    [               work_main():143] Work with channel sms. Condition: 2
+2024-09-24 13:47:01,368 INFO     [               work_main():196] [main] end work with client 1
+2024-09-24 13:47:02,341 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:04,352 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:06,343 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:08,370 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:10,392 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:12,399 ERROR    [               startAdds():90 ] Exception adds: (1054, "Unknown column 'm.client_id' in 'field list'")
+2024-09-24 13:47:37,862 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:47:37,880 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 13:51:01,539 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:51:01,561 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 13:51:03,597 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:51:03,603 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:51:03,603 DEBUG    [               work_main():143] Work with channel wa. Condition: 1
+2024-09-24 13:51:04,267 DEBUG    [               work_main():165] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 13:51:04,659 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:51:04,661 INFO     [               work_main():196] [main] end work with client 1
+2024-09-24 13:51:21,813 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:51:21,832 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 13:51:27,924 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:51:27,943 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:51:27,944 DEBUG    [               work_main():143] Work with channel wa. Condition: 1
+2024-09-24 13:51:28,587 DEBUG    [               work_main():165] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 13:51:28,947 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:51:28,949 INFO     [               work_main():196] [main] end work with client 1
+2024-09-24 13:56:53,057 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:56:53,063 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 13:56:59,122 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:56:59,142 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:56:59,142 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:56:59,143 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:56:59,143 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:56:59,143 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:57:01,106 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:57:01,111 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:57:01,111 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:57:01,112 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:57:01,112 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:57:01,113 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:57:03,108 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:57:03,125 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:57:03,125 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:57:03,125 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:57:03,125 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:57:03,125 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:57:05,124 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:57:05,144 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:57:05,144 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:57:05,145 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:57:05,146 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:57:05,146 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:57:07,141 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:57:07,157 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:57:07,157 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:57:07,157 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:57:07,157 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:57:07,157 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:58:54,601 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 13:58:54,622 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 13:58:54,625 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:58:54,628 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:58:54,628 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:58:54,628 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:58:54,628 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:58:54,628 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:58:56,641 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:58:56,646 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:58:56,646 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:58:56,647 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:58:56,647 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:58:56,647 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:58:58,672 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:58:58,688 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:58:58,688 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:58:58,688 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:58:58,688 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:58:58,688 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:00,697 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:00,697 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:00,697 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:00,697 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:00,697 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:00,697 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:02,721 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:02,737 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:02,737 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:02,737 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:02,737 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:02,737 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:04,747 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:04,769 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:04,769 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:04,769 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:04,769 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:04,769 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:06,725 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:06,725 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:06,725 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:06,725 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:06,725 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:06,725 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:08,748 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:08,764 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:08,764 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:08,764 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:08,764 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:08,764 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:10,780 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:10,796 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:10,796 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:10,796 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:10,796 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:10,796 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:12,826 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:12,842 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:12,842 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:12,842 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:12,842 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:12,842 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:14,850 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:14,865 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:14,865 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:14,865 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:14,865 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:14,865 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:16,882 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:16,899 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:16,899 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:16,900 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:16,900 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:16,900 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:18,882 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:18,904 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:18,904 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:18,905 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:18,905 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:18,905 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:20,912 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:20,931 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:20,931 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:20,933 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:20,933 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:20,934 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:22,940 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:22,959 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:22,959 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:22,960 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:22,960 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:22,960 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:24,958 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:24,963 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:24,964 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:24,965 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:24,965 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:24,965 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:26,993 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:27,011 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:27,011 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:27,011 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:27,011 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:27,011 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:29,041 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:29,064 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:29,064 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:29,064 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:29,064 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:29,064 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:31,059 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:31,076 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:31,076 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:31,076 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:31,076 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:31,076 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:33,095 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:33,123 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:33,123 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:33,123 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:33,123 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:33,123 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:35,105 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:35,131 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:35,132 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:35,133 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:35,133 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:35,133 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:37,120 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:37,136 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:37,136 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:37,136 DEBUG    [               work_main():188] Send message sms. Result: {'num': '79', 'msg': 'sdsdsdsd'}
+2024-09-24 13:59:37,136 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:37,136 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:39,147 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:39,165 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:39,165 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:39,166 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:39,166 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:39,166 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:41,175 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:41,191 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:41,191 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:41,191 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:41,191 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:41,191 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:43,180 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:43,199 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:43,199 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:43,200 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:43,200 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:43,200 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:45,217 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:45,217 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:45,217 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:45,217 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:45,217 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:45,217 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:47,235 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:47,251 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:47,251 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:47,251 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:47,251 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:47,251 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:49,267 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:49,284 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:49,284 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:49,284 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:49,284 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:49,284 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 13:59:51,265 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 13:59:51,286 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 13:59:51,286 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 13:59:51,286 DEBUG    [               work_main():188] Send message sms. Result: {'error': True, 'msg': 'number not in Russia'}
+2024-09-24 13:59:51,286 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 13:59:51,286 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:01:14,050 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:01:14,075 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:01:14,079 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:14,096 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:14,096 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:14,096 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:16,110 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:16,126 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:16,126 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:16,126 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:18,142 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:18,158 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:18,158 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:18,158 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:33,958 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:01:33,977 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:01:33,980 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:33,986 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:33,986 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:33,987 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:35,997 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:36,013 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:36,013 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:36,013 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:38,020 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:38,035 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:38,035 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:38,035 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:40,030 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:40,030 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:40,030 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:40,030 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:42,038 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:42,054 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:42,054 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:42,054 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:44,047 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:44,062 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:44,062 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:44,062 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:46,065 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:46,065 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:46,065 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:46,065 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:48,114 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:48,133 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:48,133 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:48,134 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:50,097 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:50,114 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:50,115 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:50,115 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:01:52,098 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:01:52,098 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:01:52,098 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:01:52,098 ERROR    [               work_main():203] Exception: 'str' object does not support item assignment
+2024-09-24 14:05:32,314 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:05:32,333 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:05:32,349 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:32,353 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:32,353 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:32,359 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:32,359 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:32,359 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:34,379 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:34,384 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:34,384 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:34,385 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:34,385 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:34,385 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:36,403 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:36,403 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:36,403 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:36,403 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:36,412 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:36,412 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:38,415 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:38,421 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:38,421 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:38,423 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:38,423 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:38,423 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:40,451 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:40,467 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:40,467 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:40,467 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:40,467 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:40,467 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:42,476 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:42,491 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:42,491 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:42,491 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:42,491 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:42,497 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:44,501 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:44,523 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:44,523 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:44,523 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:44,523 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:44,523 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:46,526 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:46,545 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:46,545 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:46,547 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:46,547 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:46,547 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:48,545 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:48,546 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:48,546 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:48,546 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:48,546 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:48,546 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:05:50,541 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:05:50,561 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:05:50,561 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:05:50,562 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89', 'msg': 'sdsdsdsd'}
+2024-09-24 14:05:50,562 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:05:50,562 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:06:21,498 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:06:21,514 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:06:21,516 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:06:21,518 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:06:21,518 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:06:21,518 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:06:21,518 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:06:21,518 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:06:23,521 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:06:23,535 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:06:23,535 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:06:23,536 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:06:23,536 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:06:23,536 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:06:25,525 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:06:25,525 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:06:25,525 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:06:25,525 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:06:25,525 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:06:25,536 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:06:27,525 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:06:27,525 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:06:27,525 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:06:27,525 DEBUG    [               work_main():188] Send message sms. Result: {'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:06:27,525 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:06:27,525 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:07:29,585 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:07:29,591 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:07:29,591 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:07:29,591 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:07:29,591 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:07:29,591 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:07:29,591 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:07:29,591 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:07:31,629 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:07:31,645 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:07:31,645 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:07:31,645 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:07:31,645 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:07:31,645 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:07:33,663 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:07:33,667 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:07:33,667 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:07:33,667 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:07:33,667 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:07:33,667 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:07:35,658 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:07:35,658 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:07:35,658 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:07:35,658 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:07:35,658 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:07:35,658 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:07:37,697 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:07:37,712 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:07:37,712 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:07:37,712 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'num': '89149706315', 'msg': 'sdsdsdsd'}
+2024-09-24 14:07:37,712 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:07:37,718 INFO     [               work_main():200] [main] end work with client 1
+2024-09-24 14:11:50,862 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:11:50,878 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:11:50,894 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:11:50,909 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:11:50,909 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:11:51,010 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:11:52,916 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:11:52,934 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:11:52,934 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:11:53,029 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:11:54,940 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:11:54,946 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:11:54,946 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:11:55,051 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:11:56,981 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:11:56,999 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:11:56,999 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:11:57,115 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:11:58,980 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:11:58,981 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:11:58,981 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:11:59,084 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:12:00,997 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:12:01,003 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:12:01,003 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:12:01,075 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:12:03,031 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:12:03,051 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:12:03,052 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:12:03,136 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:12:05,052 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:12:05,074 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:12:05,074 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:12:05,173 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:12:07,091 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:12:07,108 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:12:07,108 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:12:07,206 ERROR    [               work_main():208] Exception: object Response can't be used in 'await' expression
+2024-09-24 14:13:04,904 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:13:04,911 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:13:04,914 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:04,920 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:04,920 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:05,022 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '7_14300909', 'msg': 'Send in progress'}
+2024-09-24 14:13:05,022 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:06,947 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:06,963 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:06,963 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:07,048 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '2_12459545', 'msg': 'Send in progress'}
+2024-09-24 14:13:07,048 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:08,981 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:08,981 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:08,981 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:09,099 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '6_15578178', 'msg': 'Send in progress'}
+2024-09-24 14:13:09,099 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:10,995 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:11,012 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:11,012 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:11,096 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '7_19726093', 'msg': 'Send in progress'}
+2024-09-24 14:13:11,096 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:12,990 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:13,006 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:13,006 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:13,088 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '7_1341290', 'msg': 'Send in progress'}
+2024-09-24 14:13:13,088 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:15,033 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:15,058 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:15,058 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:15,147 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '10_15657887', 'msg': 'Send in progress'}
+2024-09-24 14:13:15,147 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:17,037 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:17,055 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:17,055 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:17,159 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '18_8779862', 'msg': 'Send in progress'}
+2024-09-24 14:13:17,159 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:51,693 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:13:51,711 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:13:51,727 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:51,744 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:51,744 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:51,844 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '3_10133014', 'msg': 'Send in progress'}
+2024-09-24 14:13:51,844 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:53,756 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:53,775 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:53,775 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:53,879 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '6_14667039', 'msg': 'Send in progress'}
+2024-09-24 14:13:53,879 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:55,760 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:55,767 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:55,767 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:55,881 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '7_7859182', 'msg': 'Send in progress'}
+2024-09-24 14:13:55,881 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:57,787 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:57,815 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:57,815 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:57,912 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '6_19066801', 'msg': 'Send in progress'}
+2024-09-24 14:13:57,912 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:13:59,807 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:13:59,823 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:13:59,824 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:13:59,921 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '10_7550930', 'msg': 'Send in progress'}
+2024-09-24 14:13:59,922 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:14:01,827 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:14:01,848 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:14:01,848 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:14:01,949 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '9_18621015', 'msg': 'Send in progress'}
+2024-09-24 14:14:01,949 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:14:03,854 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:14:03,859 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:14:03,859 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:14:03,947 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '18_2136590', 'msg': 'Send in progress'}
+2024-09-24 14:14:03,947 ERROR    [               work_main():208] Exception: cannot access local variable 'send_wa' where it is not associated with a value
+2024-09-24 14:14:32,937 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:14:32,956 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:14:32,981 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:14:33,007 DEBUG    [               work_main():143] Work with channel tg. Condition: 0
+2024-09-24 14:14:33,007 DEBUG    [               work_main():143] Work with channel sms. Condition: 1
+2024-09-24 14:14:33,112 DEBUG    [               work_main():188] Send message sms. Result: {'error': False, 'idMessage': '9_12349921', 'msg': 'Send in progress'}
+2024-09-24 14:14:33,114 DEBUG    [               work_main():193] Send message sms. Result: {'error': False, 'idMessage': '9_12349921', 'msg': 'Send in progress'}
+2024-09-24 14:14:33,114 DEBUG    [               work_main():143] Work with channel wa. Condition: 2
+2024-09-24 14:14:33,115 INFO     [               work_main():205] [main] end work with client 1
+2024-09-24 14:26:01,526 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:26:01,568 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:26:07,618 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:07,636 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:07,636 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:07,752 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '5_2025750', 'msg': 'Send in progress'}
+2024-09-24 14:26:07,752 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:09,630 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:09,646 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:09,646 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:09,740 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '2_12485885', 'msg': 'Send in progress'}
+2024-09-24 14:26:09,740 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:11,647 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:11,653 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:11,653 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:11,753 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '7_5888550', 'msg': 'Send in progress'}
+2024-09-24 14:26:11,753 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:13,660 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:13,666 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:13,666 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:13,758 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '6_8490747', 'msg': 'Send in progress'}
+2024-09-24 14:26:13,758 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:15,681 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:15,698 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:15,698 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:15,802 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '9_8481076', 'msg': 'Send in progress'}
+2024-09-24 14:26:15,802 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:17,682 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:17,682 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:17,682 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:17,759 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '9_15340249', 'msg': 'Send in progress'}
+2024-09-24 14:26:17,759 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:19,710 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:19,726 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:19,726 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:19,827 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '1_13150506', 'msg': 'Send in progress'}
+2024-09-24 14:26:19,827 ERROR    [               work_main():212] Exception: 'id'
+2024-09-24 14:26:50,354 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:26:50,375 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:26:50,378 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:26:50,384 DEBUG    [               work_main():144] Work with channel tg. Condition: 0
+2024-09-24 14:26:50,384 DEBUG    [               work_main():144] Work with channel sms. Condition: 1
+2024-09-24 14:26:50,497 DEBUG    [               work_main():189] Send message sms. Result: {'error': False, 'idMessage': '6_12969680', 'msg': 'Send in progress'}
+2024-09-24 14:26:50,512 DEBUG    [               work_main():197] Send message sms sucsess
+2024-09-24 14:26:50,512 DEBUG    [               work_main():144] Work with channel wa. Condition: 2
+2024-09-24 14:26:50,512 INFO     [               work_main():209] [main] end work with client 1
+2024-09-24 14:37:22,706 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:37:22,722 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:37:45,012 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:45,042 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:45,042 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:45,143 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '7_6658032', 'msg': 'Send in progress'}
+2024-09-24 14:37:45,544 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:45,544 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:45,544 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:47,038 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:47,063 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:47,063 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:47,163 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '8_14377134', 'msg': 'Send in progress'}
+2024-09-24 14:37:47,500 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:47,500 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:47,500 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:49,052 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:49,057 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:49,058 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:49,166 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '11_13124541', 'msg': 'Send in progress'}
+2024-09-24 14:37:49,513 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:49,513 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:49,513 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:51,072 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:51,072 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:51,072 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:51,170 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '3_10131865', 'msg': 'Send in progress'}
+2024-09-24 14:37:51,520 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:51,520 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:51,520 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:53,085 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:53,101 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:53,101 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:53,206 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '1_14911645', 'msg': 'Send in progress'}
+2024-09-24 14:37:53,565 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:53,565 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:53,565 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:55,113 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:55,142 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:55,142 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:55,234 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '16_7417719', 'msg': 'Send in progress'}
+2024-09-24 14:37:55,612 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:55,612 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:55,612 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:57,149 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:57,165 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:57,165 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:57,250 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '4_17865597', 'msg': 'Send in progress'}
+2024-09-24 14:37:57,781 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:57,781 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:57,781 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:37:59,167 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:37:59,186 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:37:59,186 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:37:59,297 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '3_14106947', 'msg': 'Send in progress'}
+2024-09-24 14:37:59,636 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:37:59,640 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:37:59,640 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:38:44,101 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:38:44,130 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:38:44,147 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:38:44,164 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:38:44,164 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:38:44,262 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '9_12862195', 'msg': 'Send in progress'}
+2024-09-24 14:38:44,644 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:38:44,644 DEBUG    [               work_main():145] Work with channel wa. Condition: 2
+2024-09-24 14:38:44,645 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:39:02,324 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:39:02,330 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:39:02,330 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:39:02,963 DEBUG    [               work_main():167] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:39:03,670 DEBUG    [               work_main():177] Send message wa. Result: {'idMessage': 'mqueue-id-9a6949fc-4307-4539-9d57-ebe282e17f0f'}
+2024-09-24 14:39:03,670 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:39:03,767 DEBUG    [               work_main():209] Send message sms. Result: {'error': False, 'idMessage': '1_6267628', 'msg': 'Send in progress'}
+2024-09-24 14:39:04,106 DEBUG    [               work_main():219] Send message sms success
+2024-09-24 14:39:04,107 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:39:32,660 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:39:32,664 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:39:32,664 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:39:33,291 DEBUG    [               work_main():167] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:39:33,997 DEBUG    [               work_main():177] Send message wa. Result: {'idMessage': 'mqueue-id-8e56f932-dbae-4d5b-827f-ea64937779d8'}
+2024-09-24 14:39:33,997 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:39:33,998 INFO     [               work_main():251] [main] end work with client 1
+2024-09-24 14:40:30,680 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:40:30,713 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:40:36,785 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:40:36,801 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:40:36,801 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:40:36,801 DEBUG    [               work_main():169] Exist 79149706315: {'existsWhatsapp': False}
+2024-09-24 14:40:36,801 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:40:36,904 DEBUG    [               work_main():227] Send message sms. Result: {'error': False, 'idMessage': '1_19480917', 'msg': 'Send in progress'}
+2024-09-24 14:40:37,277 DEBUG    [               work_main():237] Send message sms sucsess
+2024-09-24 14:40:37,277 INFO     [               work_main():253] [main] end work with client 1
+2024-09-24 14:41:03,082 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:41:03,087 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:41:03,087 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:41:03,087 DEBUG    [               work_main():169] Exist 79149706315: {'existsWhatsapp': False}
+2024-09-24 14:41:03,087 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:41:03,200 DEBUG    [               work_main():227] Send message sms. Result: {'error': False, 'idMessage': '5_9932960', 'msg': 'Send in progress'}
+2024-09-24 14:41:03,565 DEBUG    [               work_main():237] Send message sms sucsess
+2024-09-24 14:41:03,565 INFO     [               work_main():253] [main] end work with client 1
+2024-09-24 14:41:29,396 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:41:29,424 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:41:29,424 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:41:29,424 DEBUG    [               work_main():169] Exist 79149706315: {'existsWhatsapp': False}
+2024-09-24 14:41:29,424 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:41:29,530 DEBUG    [               work_main():227] Send message sms. Result: {'error': False, 'idMessage': '8_16740656', 'msg': 'Send in progress'}
+2024-09-24 14:41:29,862 DEBUG    [               work_main():237] Send message sms sucsess
+2024-09-24 14:41:29,862 INFO     [               work_main():253] [main] end work with client 1
+2024-09-24 14:42:48,959 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:42:48,966 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:43:01,030 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:43:01,036 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:43:01,036 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:43:01,037 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': False}
+2024-09-24 14:43:01,037 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:43:01,416 INFO     [               work_main():255] [main] end work with client 1
+2024-09-24 14:43:13,625 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:43:13,640 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:43:19,715 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:43:19,733 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:43:19,734 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:43:19,734 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': False}
+2024-09-24 14:43:19,734 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:43:20,114 INFO     [               work_main():255] [main] end work with client 1
+2024-09-24 14:43:29,822 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:43:29,841 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:43:29,841 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:43:29,841 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': False}
+2024-09-24 14:43:29,841 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:43:29,957 DEBUG    [               work_main():229] Send message sms. Result: {'error': False, 'idMessage': '11_13326848', 'msg': 'Send in progress'}
+2024-09-24 14:43:30,337 DEBUG    [               work_main():239] Send message sms sucsess
+2024-09-24 14:43:30,337 INFO     [               work_main():255] [main] end work with client 1
+2024-09-24 14:43:54,994 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:43:55,013 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:44:07,187 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:44:07,205 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:44:07,205 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:44:07,904 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:44:08,623 DEBUG    [               work_main():180] Send message wa. Result: {'idMessage': 'mqueue-id-35e7f08f-e2b5-4f96-a92b-ac330fc03125'}
+2024-09-24 14:44:08,623 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2024-09-24 14:44:08,624 INFO     [               work_main():255] [main] end work with client 1
+2024-09-24 14:48:19,514 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:48:19,557 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:48:54,025 INFO     [               work_adds():270] [adds] work with client 1
+2024-09-24 14:48:54,041 DEBUG    [               work_adds():316] Work with channel tg. Condition: 0
+2024-09-24 14:48:54,041 DEBUG    [               work_adds():316] Work with channel wa. Condition: 1
+2024-09-24 14:48:54,927 DEBUG    [               work_adds():341] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:48:55,639 DEBUG    [               work_adds():351] Send message wa. Result: {'idMessage': 'mqueue-id-9e1ca9e3-2cff-49c2-b002-77467d5c1c26'}
+2024-09-24 14:48:55,640 DEBUG    [               work_adds():316] Work with channel sms. Condition: 2
+2024-09-24 14:48:55,640 INFO     [               work_adds():426] [adds] end work with client 1
+2024-09-24 14:49:28,278 INFO     [               work_adds():270] [adds] work with client 1
+2024-09-24 14:49:28,278 DEBUG    [               work_adds():316] Work with channel tg. Condition: 0
+2024-09-24 14:49:28,278 DEBUG    [               work_adds():316] Work with channel wa. Condition: 1
+2024-09-24 14:49:28,941 DEBUG    [               work_adds():341] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:49:29,652 DEBUG    [               work_adds():351] Send message wa. Result: {'idMessage': 'mqueue-id-33b6ec47-6be3-4ab0-8b91-fa3bf065f588'}
+2024-09-24 14:49:29,653 DEBUG    [               work_adds():316] Work with channel sms. Condition: 1
+2024-09-24 14:49:29,761 DEBUG    [               work_adds():384] Send message sms. Result: {'error': False, 'idMessage': '4_6829564', 'msg': 'Send in progress'}
+2024-09-24 14:49:29,762 ERROR    [               work_adds():429] Exception: 'count_sms'
+2024-09-24 14:49:58,613 INFO     [               work_adds():270] [adds] work with client 1
+2024-09-24 14:49:58,632 DEBUG    [               work_adds():316] Work with channel tg. Condition: 0
+2024-09-24 14:49:58,632 DEBUG    [               work_adds():316] Work with channel wa. Condition: 1
+2024-09-24 14:49:59,257 DEBUG    [               work_adds():341] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:49:59,996 DEBUG    [               work_adds():351] Send message wa. Result: {'idMessage': 'mqueue-id-53871908-ecb5-4929-97b3-3cf866aa3a88'}
+2024-09-24 14:49:59,996 DEBUG    [               work_adds():316] Work with channel sms. Condition: 1
+2024-09-24 14:50:00,088 DEBUG    [               work_adds():384] Send message sms. Result: {'error': False, 'idMessage': '16_7855890', 'msg': 'Send in progress'}
+2024-09-24 14:50:00,088 ERROR    [               work_adds():429] Exception: 'count_sms'
+2024-09-24 14:50:10,718 INFO     [               work_main():98 ] [main] work with client 1
+2024-09-24 14:50:10,733 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2024-09-24 14:50:10,733 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2024-09-24 14:50:11,373 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:50:12,153 DEBUG    [               work_main():180] Send message wa. Result: {'idMessage': 'mqueue-id-f8001d58-66a8-43e8-a502-d318ea9b5b98'}
+2024-09-24 14:50:12,153 DEBUG    [               work_main():145] Work with channel sms. Condition: 1
+2024-09-24 14:50:12,243 DEBUG    [               work_main():213] Send message sms. Result: {'error': False, 'idMessage': '6_19496425', 'msg': 'Send in progress'}
+2024-09-24 14:50:12,587 DEBUG    [               work_main():223] Send message sms success
+2024-09-24 14:50:12,587 INFO     [               work_main():255] [main] end work with client 1
+2024-09-24 14:50:50,067 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:50:50,107 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:51:00,249 INFO     [               work_adds():270] [adds] work with client 1
+2024-09-24 14:51:00,266 DEBUG    [               work_adds():316] Work with channel tg. Condition: 0
+2024-09-24 14:51:00,267 DEBUG    [               work_adds():316] Work with channel wa. Condition: 1
+2024-09-24 14:51:00,909 DEBUG    [               work_adds():341] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:51:01,624 DEBUG    [               work_adds():351] Send message wa. Result: {'idMessage': 'mqueue-id-c25e72b3-99f1-44e6-9e98-a5f1866e4755'}
+2024-09-24 14:51:01,624 DEBUG    [               work_adds():316] Work with channel sms. Condition: 1
+2024-09-24 14:51:01,735 DEBUG    [               work_adds():384] Send message sms. Result: {'error': False, 'idMessage': '16_6779467', 'msg': 'Send in progress'}
+2024-09-24 14:51:01,736 ERROR    [               work_adds():429] Exception: 'count_sms'
+2024-09-24 14:51:24,491 INFO     [               work_adds():270] [adds] work with client 1
+2024-09-24 14:51:24,491 DEBUG    [               work_adds():316] Work with channel tg. Condition: 0
+2024-09-24 14:51:24,491 DEBUG    [               work_adds():316] Work with channel wa. Condition: 1
+2024-09-24 14:51:25,104 DEBUG    [               work_adds():341] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:51:25,806 DEBUG    [               work_adds():351] Send message wa. Result: {'idMessage': 'mqueue-id-e39fb21b-1ee4-43b2-ac60-929f9162447e'}
+2024-09-24 14:51:25,806 DEBUG    [               work_adds():316] Work with channel sms. Condition: 1
+2024-09-24 14:51:25,916 DEBUG    [               work_adds():384] Send message sms. Result: {'error': False, 'idMessage': '10_2551744', 'msg': 'Send in progress'}
+2024-09-24 14:51:25,916 ERROR    [               work_adds():429] Exception: 'count_sms'
+2024-09-24 14:52:09,003 INFO     [               startMain():34 ] Start main sender thread
+2024-09-24 14:52:09,017 INFO     [               startAdds():64 ] Start adds sender thread
+2024-09-24 14:52:19,110 INFO     [               work_adds():270] [adds] work with client 1
+2024-09-24 14:52:19,116 DEBUG    [               work_adds():317] Work with channel tg. Condition: 0
+2024-09-24 14:52:19,116 DEBUG    [               work_adds():317] Work with channel wa. Condition: 1
+2024-09-24 14:52:19,766 DEBUG    [               work_adds():342] Exist 79149706315: {'existsWhatsapp': True}
+2024-09-24 14:52:20,629 DEBUG    [               work_adds():352] Send message wa. Result: {'idMessage': 'mqueue-id-1170a56c-efa4-4975-9b6e-590dd91b0fb5'}
+2024-09-24 14:52:20,629 DEBUG    [               work_adds():317] Work with channel sms. Condition: 1
+2024-09-24 14:52:20,735 DEBUG    [               work_adds():385] Send message sms. Result: {'error': False, 'idMessage': '7_4792569', 'msg': 'Send in progress'}
+2024-09-24 14:52:21,092 DEBUG    [               work_adds():395] Send message sms success
+2024-09-24 14:52:21,092 INFO     [               work_adds():427] [adds] end work with client 1

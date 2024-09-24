@@ -1,10 +1,12 @@
 import asyncio
 import pymysql
 import configparser
+import json
 
 from loggerNS import init_logger
 from wapi import wapi
 from yc import yclients
+from sms import sms
 
 class sender():
 
@@ -14,6 +16,9 @@ class sender():
         config = configparser.ConfigParser()
         config.read("settings.ini")
         self.db = config['database']
+        self.pulsar_count_main = int (config['application']['count_pulsar_main_workers'])
+        self.pulsar_count_adds = int (config['application']['count_pulsar_adds_workers'])
+        self.db_workers = bool(config['application']['database_workers'])
         self.timeout_main = int (config['application']['timeout_main'])
         self.timeout_adds = int (config['application']['timeout_adds'])
         self.clients_in_work_main = []
@@ -25,55 +30,65 @@ class sender():
         self.loop.create_task(self.startMain(), name=f"main_sender")
 
     async def startMain(self):
-        self.logger.info(f"Start main sender thread")
-        while True:
-            try:
-                con = pymysql.connect(host=str(self.db['host']), 
-                                    port=int(self.db['port']), 
-                                    user=str(self.db['login']), 
-                                    passwd=str(self.db['pass']), 
-                                    db=str(self.db['name']), 
-                                    charset='utf8mb4',
-                                    cursorclass=pymysql.cursors.DictCursor)
-                cur = con.cursor()
-                cur.execute("select client_id from messages where status = 0 and client_id in (select client_id from wapi_kreds where status = 1) group by 1")
-                clients = cur.fetchall()
-                for c in clients:
-                    if (c['client_id'] not in self.clients_in_work_main):
-                        self.loop.create_task(self.work_main(c['client_id']), name=f"worker_{c['client_id']}")
-                        self.clients_in_work_main.append(c['client_id'])
-                cur.close()
-                con.close()
-                await asyncio.sleep(self.timeout_main)
-            except Exception as e:
-                self.logger.error(f"Exception main: {e}")
-                await asyncio.sleep(self.timeout_main)
+        if self.db_workers:
+            self.logger.info(f"Start main sender thread")
+            while True:
+                try:
+                    con = pymysql.connect(host=str(self.db['host']), 
+                                        port=int(self.db['port']), 
+                                        user=str(self.db['login']), 
+                                        passwd=str(self.db['pass']), 
+                                        db=str(self.db['name']), 
+                                        charset='utf8mb4',
+                                        cursorclass=pymysql.cursors.DictCursor)
+                    cur = con.cursor()
+                    cur.execute("select m.client_id from messages m where m.status = 0 \
+                                and (m.client_id in (select client_id from wapi_kreds where status = 1 and client_id = m.client_id) \
+                                or (m.client_id in (select client_id from sms_kreds where sms_count > 0))) \
+                                and (select timeto from clients where id = m.client_id) >= unix_timestamp(now()) \
+                                group by 1")
+                    clients = cur.fetchall()
+                    for c in clients:
+                        if (c['client_id'] not in self.clients_in_work_main):
+                            self.loop.create_task(self.work_main(c['client_id']), name=f"worker_{c['client_id']}")
+                            self.clients_in_work_main.append(c['client_id'])
+                    cur.close()
+                    con.close()
+                    await asyncio.sleep(self.timeout_main)
+                except Exception as e:
+                    self.logger.error(f"Exception main: {e}")
+                    await asyncio.sleep(self.timeout_main)
 
     async def startAdds(self):
-        self.logger.info(f"Start adds sender thread")
-        while True:
-            try:
-                con = pymysql.connect(host=str(self.db['host']), 
-                                    port=int(self.db['port']), 
-                                    user=str(self.db['login']), 
-                                    passwd=str(self.db['pass']), 
-                                    db=str(self.db['name']), 
-                                    charset='utf8mb4',
-                                    cursorclass=pymysql.cursors.DictCursor)
-                cur = con.cursor()
-                cur.execute("select client_id from messages where status = 100 and client_id in (select client_id from wapi_kreds where status = 1) \
-                            and client_id in (select client_id from clients_settings where mailing_status = 1) group by 1")
-                clients = cur.fetchall()
-                for c in clients:
-                    if (c['client_id'] not in self.clients_in_work_adds):
-                        self.loop.create_task(self.work_adds(c['client_id']), name=f"worker_{c['client_id']}")
-                        self.clients_in_work_adds.append(c['client_id'])
-                cur.close()
-                con.close()
-                await asyncio.sleep(self.timeout_adds)
-            except Exception as e:
-                self.logger.error(f"Exception adds: {e}")
-                await asyncio.sleep(self.timeout_adds)
+        if self.db_workers:
+            self.logger.info(f"Start adds sender thread")
+            while True:
+                try:
+                    con = pymysql.connect(host=str(self.db['host']), 
+                                        port=int(self.db['port']), 
+                                        user=str(self.db['login']), 
+                                        passwd=str(self.db['pass']), 
+                                        db=str(self.db['name']), 
+                                        charset='utf8mb4',
+                                        cursorclass=pymysql.cursors.DictCursor)
+                    cur = con.cursor()
+                    cur.execute("select m.client_id from messages m where m.status = 100 \
+                                and (m.client_id in (select client_id from wapi_kreds where status = 1 and client_id = m.client_id) \
+                                or (m.client_id in (select client_id from sms_kreds where sms_count > 0)))\
+                                and m.client_id in (select client_id from clients_settings where mailing_status = 1 and client_id = m.client_id) \
+                                and (select timeto from clients where id = m.client_id) >= unix_timestamp(now()) \
+                                group by 1")
+                    clients = cur.fetchall()
+                    for c in clients:
+                        if (c['client_id'] not in self.clients_in_work_adds):
+                            self.loop.create_task(self.work_adds(c['client_id']), name=f"worker_{c['client_id']}")
+                            self.clients_in_work_adds.append(c['client_id'])
+                    cur.close()
+                    con.close()
+                    await asyncio.sleep(self.timeout_adds)
+                except Exception as e:
+                    self.logger.error(f"Exception adds: {e}")
+                    await asyncio.sleep(self.timeout_adds)
 
     async def work_main(self, client_id):
         while True:
@@ -93,15 +108,23 @@ class sender():
                 cur.execute("select * from clients where id = %s and unix_timestamp(now()) < timeto", 
                             (client_id))
                 client = cur.fetchone()
-                cur.execute("select * from messages where status = 0 and client_id = %s limit 1",
+                cur.execute("select id, yc_id, wa_id, client_id, phone, message, status, ceil(LENGTH(message)/70) as count_sms from messages \
+                            where status = 0 and client_id = %s limit 1",
                             (client_id))
                 message = cur.fetchone()
                 cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
                             (client_id))
-                kreds = cur.fetchone()
+                kreds_whatsapp = cur.fetchone()
+                cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
+                            (client_id))
+                kreds_sms = cur.fetchone()
+                cur.execute("select cascade_settings from clients_settings where client_id = %s", 
+                            (client_id))
+                cascade_settings = json.loads(cur.fetchone()['cascade_settings'])
+                cascade_settings_sorted = await self.sortCond(cascade_settings)
 
                 if (not client):
-                    # Отправка в YC, что абонента либо нет, лиюо заблочен
+                    # Отправка в YC, что абонента либо нет, либо заблочен
                     cur.execute("select * from clients where id = %s", 
                             (client_id))
                     client = cur.fetchone()
@@ -116,56 +139,115 @@ class sender():
                     self.clients_in_work_main.remove(client_id)
                     break
 
-                if (not kreds):
-                    # Отправка в YC, что нет возможности доставить
-                    self.logger.error(f"Not exist whatsapp kreds or whatsap in qr state")
-                    await yc.sendResponse(client['token'], message['yc_id'], 16)
+                send_flag = False
+                already_send = False
+                for key, value in cascade_settings_sorted.items():
+                    self.logger.debug(f"Work with channel {key}. Condition: {value}")
+                    match key:
+                        case "tg":
+                            match int(value):
+                                case 0:
+                                    send_flag = False
+                                case 1:
+                                    pass
+                                case 2:
+                                    pass
+                                case _:
+                                    pass
+                        case "wa":
+                            match int(value):
+                                case 0:
+                                    send_flag = False
+                                case 1:
+                                    if (kreds_whatsapp):
+                                        wap = wapi(**{"instance": kreds_whatsapp['instance'], "token": kreds_whatsapp['token']})
+                                        if (len(message['phone']) > 17):
+                                            check = {'existsWhatsapp': True}
+                                        # elif (message['phone'] == '79149706315'):
+                                        #     check = {'existsWhatsapp': False}
+                                        else:
+                                            check = await wap.CheckWhatsapp(message['phone'])
+                                        self.logger.debug(f"Exist {message['phone']}: {check}")
+                                        if "existsWhatsapp" in check:
+                                            if (check['existsWhatsapp']):
+                                                # Есть whatsap, высылаем сообщение
+                                                send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
+                                                if ("idMessage" in send_wa) or ("idQueue" in send_wa):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_wa['idMessage'], message['id']))
+                                                    con.commit()
+                                                    await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                    self.logger.debug(f"Send message {key}. Result: {send_wa}")
+                                                    send_flag = True
+                                                    already_send = True
+                                case 2:
+                                    if (not send_flag and kreds_whatsapp):
+                                        wap = wapi(**{"instance": kreds_whatsapp['instance'], "token": kreds_whatsapp['token']})
+                                        if (len(message['phone']) > 17):
+                                            check = {'existsWhatsapp': True}
+                                        else:
+                                            check = await wap.CheckWhatsapp(message['phone'])
+                                        self.logger.debug(f"Exist {message['phone']}: {check}")
+                                        if "existsWhatsapp" in check:
+                                            if (check['existsWhatsapp']):
+                                                # Есть whatsap, высылаем сообщение
+                                                send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
+                                                if ("idMessage" in send_wa) or ("idQueue" in send_wa):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_wa['idMessage'], message['id']))
+                                                    con.commit()
+                                                    await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                    self.logger.debug(f"Send message {key}. Result: {send_wa}")
+                                                    send_flag = True
+                                                    already_send = True
+                                case _:
+                                    pass
+                        case "sms":
+                            match int(value):
+                                case 0:
+                                    send_flag = False
+                                case 1:
+                                    if (kreds_sms):
+                                        sms_sender = sms()
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        self.logger.debug(f"Send message {key}. Result: {send_sms}")
+                                        if ("idMessage" in send_sms):
+                                                if (not already_send):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_sms['idMessage'], message['id']))
+                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                            where client_id = %s", 
+                                                            (message['count_sms'], client_id))
+                                                con.commit()
+                                                await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                self.logger.debug(f"Send message {key} success")
+                                                send_flag = True
+                                case 2:
+                                    if (not send_flag and kreds_sms):
+                                        sms_sender = sms()
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        self.logger.debug(f"Send message {key}. Result: {send_sms}")
+                                        if ("idMessage" in send_sms):
+                                                if (not already_send):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_sms['idMessage'], message['id']))
+                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                            where client_id = %s", 
+                                                            (message['count_sms'], client_id))
+                                                con.commit()
+                                                await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                self.logger.debug(f"Send message {key} sucsess")
+                                                send_flag = True
+                                case _:
+                                    pass
 
-                    cur.close()
-                    con.close()
-                    self.clients_in_work_main.remove(client_id)
-                    break
-
-                # Сама отправка
-                wap = wapi(**{"instance": kreds['instance'], "token": kreds['token']})
-                if (len(message['phone']) > 17):
-                    check = {'existsWhatsapp': True}
-                else:
-                    check = await wap.CheckWhatsapp(message['phone'])
-                self.logger.debug(f"Result send: {check}")
-                if "existsWhatsapp" in check:
-                    if (check['existsWhatsapp']):
-                        # Есть whatsap, высылаем сообщение
-                        send = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
-                        if "idMessage" in send:
-                            cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
-                                        (send['idMessage'], message['id']))
-                            con.commit()
-                            # Отправка статуса в YC
-                            await yc.sendResponse(client['token'], message['yc_id'], 8)
-                        if "status" in send:
-                            cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                        (send['msg'], message['id']))
-                            con.commit()
-                            # Отправка статуса в YC
-                            await yc.sendResponse(client['token'], message['yc_id'], 2)
-                    else:
-                        # Нет whatsap, отправляем в YC ответ
-                        cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                    ("Not exist whatsap", message['id']))
-                        con.commit()
-                        self.logger.debug(f"Not exist whatsap")
-                        await yc.sendResponse(client['token'], message['yc_id'], 2)
-                        # break
-                else:
-                    # Неизвестная ошибка, отправляем в YC ответ
-                    cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                ("Unknown error", message['id']))
+                # Апдейт статуса на неуспех
+                if (not send_flag):
+                    cur.execute("update messages set status = 3, wa_id = %s where id = %s", 
+                                ("Unknown_error", message['id']))
                     con.commit()
-                    self.logger.error(f"Unknown error")
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
-                    # break
-
+                    
                 # Закрываем сессию и чистим список клиентов для отправки
                 self.clients_in_work_main.remove(client_id)
                 cur.close()
@@ -198,12 +280,20 @@ class sender():
                 cur.execute("select * from clients where id = %s and unix_timestamp(now()) < timeto", 
                             (client_id))
                 client = cur.fetchone()
-                cur.execute("select * from messages where status = 100 and client_id = %s limit 1",
+                cur.execute("select id, yc_id, wa_id, client_id, phone, message, status, ceil(LENGTH(message)/70) as count_sms from messages \
+                            where status = 100 and client_id = %s limit 1",
                             (client_id))
                 message = cur.fetchone()
                 cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
                             (client_id))
-                kreds = cur.fetchone()
+                kreds_whatsapp = cur.fetchone()
+                cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
+                            (client_id))
+                kreds_sms = cur.fetchone()
+                cur.execute("select cascade_settings from clients_settings where client_id = %s", 
+                            (client_id))
+                cascade_settings = json.loads(cur.fetchone()['cascade_settings'])
+                cascade_settings_sorted = await self.sortCond(cascade_settings)
 
                 if (not client):
                     # Отправка в YC, что абонента либо нет, лиюо заблочен
@@ -221,48 +311,115 @@ class sender():
                     self.clients_in_work_adds.remove(client_id)
                     break
 
-                if (not kreds):
-                    # Отправка в YC, что нет возможности доставить
-                    self.logger.error(f"Not exist whatsapp kreds or whatsap in qr state")
-                    await yc.sendResponse(client['token'], message['yc_id'], 16)
+                send_flag = False
+                already_send = False
+                for key, value in cascade_settings_sorted.items():
+                    self.logger.debug(f"Work with channel {key}. Condition: {value}")
+                    match key:
+                        case "tg":
+                            match int(value):
+                                case 0:
+                                    send_flag = False
+                                case 1:
+                                    pass
+                                case 2:
+                                    pass
+                                case _:
+                                    pass
+                        case "wa":
+                            match int(value):
+                                case 0:
+                                    send_flag = False
+                                case 1:
+                                    if (kreds_whatsapp):
+                                        wap = wapi(**{"instance": kreds_whatsapp['instance'], "token": kreds_whatsapp['token']})
+                                        if (len(message['phone']) > 17):
+                                            check = {'existsWhatsapp': True}
+                                        # elif (message['phone'] == '79149706315'):
+                                        #     check = {'existsWhatsapp': False}
+                                        else:
+                                            check = await wap.CheckWhatsapp(message['phone'])
+                                        self.logger.debug(f"Exist {message['phone']}: {check}")
+                                        if "existsWhatsapp" in check:
+                                            if (check['existsWhatsapp']):
+                                                # Есть whatsap, высылаем сообщение
+                                                send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
+                                                if ("idMessage" in send_wa) or ("idQueue" in send_wa):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_wa['idMessage'], message['id']))
+                                                    con.commit()
+                                                    await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                    self.logger.debug(f"Send message {key}. Result: {send_wa}")
+                                                    send_flag = True
+                                                    already_send = True
+                                case 2:
+                                    if (not send_flag and kreds_whatsapp):
+                                        wap = wapi(**{"instance": kreds_whatsapp['instance'], "token": kreds_whatsapp['token']})
+                                        if (len(message['phone']) > 17):
+                                            check = {'existsWhatsapp': True}
+                                        else:
+                                            check = await wap.CheckWhatsapp(message['phone'])
+                                        self.logger.debug(f"Exist {message['phone']}: {check}")
+                                        if "existsWhatsapp" in check:
+                                            if (check['existsWhatsapp']):
+                                                # Есть whatsap, высылаем сообщение
+                                                send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
+                                                if ("idMessage" in send_wa) or ("idQueue" in send_wa):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_wa['idMessage'], message['id']))
+                                                    con.commit()
+                                                    await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                    self.logger.debug(f"Send message {key}. Result: {send_wa}")
+                                                    send_flag = True
+                                                    already_send = True
+                                case _:
+                                    pass
+                        case "sms":
+                            match int(value):
+                                case 0:
+                                    send_flag = False
+                                case 1:
+                                    if (kreds_sms):
+                                        sms_sender = sms()
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        self.logger.debug(f"Send message {key}. Result: {send_sms}")
+                                        if ("idMessage" in send_sms):
+                                                if (not already_send):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_sms['idMessage'], message['id']))
+                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                            where client_id = %s", 
+                                                            (message['count_sms'], client_id))
+                                                con.commit()
+                                                await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                self.logger.debug(f"Send message {key} success")
+                                                send_flag = True
+                                case 2:
+                                    if (not send_flag and kreds_sms):
+                                        sms_sender = sms()
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        self.logger.debug(f"Send message {key}. Result: {send_sms}")
+                                        if ("idMessage" in send_sms):
+                                                if (not already_send):
+                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                                (send_sms['idMessage'], message['id']))
+                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                            where client_id = %s", 
+                                                            (message['count_sms'], client_id))
+                                                con.commit()
+                                                await yc.sendResponse(client['token'], message['yc_id'], 4)
+                                                self.logger.debug(f"Send message {key} sucsess")
+                                                send_flag = True
+                                case _:
+                                    pass
 
-                    cur.close()
-                    con.close()
-                    self.clients_in_work_adds.remove(client_id)
-                    break
-
-                # Сама отправка
-                wap = wapi(**{"instance": kreds['instance'], "token": kreds['token']})
-                check = await wap.CheckWhatsapp(message['phone'])
-                if "existsWhatsapp" in check:
-                    if (check['existsWhatsapp']):
-                        # Есть whatsap, высылаем сообщение
-                        send = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
-                        if "idMessage" in send:
-                            cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
-                                        (send['idMessage'], message['id']))
-                            con.commit()
-                            # Отправка статуса в YC
-                            await yc.sendResponse(client['token'], message['yc_id'], 8)
-                        if "status" in send:
-                            cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                        (send['msg'], message['id']))
-                            con.commit()
-                            # Отправка статуса в YC
-                            await yc.sendResponse(client['token'], message['yc_id'], 2)
-                    else:
-                        # Нет whatsap, отправляем в YC ответ
-                        cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                    ("Not exist whatsapp", message['id']))
-                        con.commit()
-                        await yc.sendResponse(client['token'], message['yc_id'], 2)
-                else:
-                    # Неизвестная ошибка, отправляем в YC ответ
-                    cur.execute("update messages set status = 3, reason = %s where id = %s", 
-                                ("Unknown error", message['id']))
+                # Апдейт статуса на неуспех
+                if (not send_flag):
+                    cur.execute("update messages set status = 3, wa_id = %s where id = %s", 
+                                ("Unknown_error", message['id']))
                     con.commit()
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
-
+                
                 # Закрываем сессию и чистим список клиентов для отправки
                 self.clients_in_work_adds.remove(client_id)
                 cur.close()
@@ -277,13 +434,38 @@ class sender():
                     pass
                 break
 
+    async def startMain_pulsar(self):
+        self.logger.info(f"Start Main_pulsar thread")
+
+    async def startAdds_pulsar(self):
+        self.logger.info(f"Start Adds_pulsar thread")
+
+    async def sortCond(self, array: dict):
+        new_array = {}
+        for i in range(0, len(array)):
+            for key, value in array.items():
+                if (int(value) == i):
+                    new_array[key] = i
+        return new_array
 
 
 # asyncio.run(sender().start())
 
 if __name__=='__main__':
+    config = configparser.ConfigParser()
+    config.read("settings.ini")
     loop = asyncio.get_event_loop()
     sender = sender()
-    loop.create_task(sender.startMain(), name=f"main_sender")
-    loop.create_task(sender.startAdds(), name=f"adds_sender")
+    if (bool(config['application']['database_workers'])):
+        loop.create_task(sender.startMain(), name=f"main_sender")
+        loop.create_task(sender.startAdds(), name=f"adds_sender")
+
+    # Запуск воркеров main для работы с pulsar
+    for i in range(int (config['application']['count_pulsar_main_workers'])):
+        loop.create_task(sender.startMain_pulsar(), name=f"{i}_main_sender_pulsar")
+
+    # Запуск воркеров adds для работы с pulsar
+    for i in range(int (config['application']['count_pulsar_adds_workers'])):
+        loop.create_task(sender.startAdds_pulsar(), name=f"{i}_adds_sender_pulsar")
+
     loop.run_forever()

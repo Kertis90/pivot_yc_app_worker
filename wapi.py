@@ -3,6 +3,7 @@ import aiohttp
 import json
 
 class wapi():
+    
     def __init__(self, **kwargs):
         self.instance = str(kwargs['instance'])
         self.token = str(kwargs['token'])
