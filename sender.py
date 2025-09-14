@@ -1,5 +1,5 @@
 import asyncio
-import pymysql
+import aiomysql
 import configparser
 import json
 import re
@@ -38,7 +38,9 @@ class sender():
         self.topic = config['application']['topic']
         self.consumer_name = config['application']['consumer_name']
         self.producer_name = config['application']['producer_name']
-        self.runtime_clients = self.runtimeClientCreate()
+        # self.runtime_clients = self.runtimeClientCreate()
+        loop = asyncio.get_event_loop()
+        loop.run_until_complete(self.runtimeClientCreate())
         self.queue_delete = []
         self.queue_is_active = []
 
@@ -58,16 +60,16 @@ class sender():
                 inputHash = request.rel_url.query['hash']
                 inputClient = request.rel_url.query['client']
                 method = request.match_info['method']
-                con = pymysql.connect(host=str(self.db['host']), 
+                con = await aiomysql.connect(host=str(self.db['host']), 
                                     port=int(self.db['port']), 
                                     user=str(self.db['login']), 
-                                    passwd=str(self.db['pass']), 
+                                    password=str(self.db['pass']), 
                                     db=str(self.db['name']), 
                                     charset='utf8mb4',
-                                    cursorclass=pymysql.cursors.DictCursor)
-                cur = con.cursor()
-                cur.execute("select value from settings where name = 'password_salt'")
-                pass_salt = cur.fetchone()['value']
+                                    cursorclass=aiomysql.cursors.DictCursor)
+                cur = await con.cursor()
+                await cur.execute("select value from settings where name = 'password_salt'")
+                pass_salt = (await cur.fetchone())['value']
                 check_hash = await self.md5_encode_with_salt(inputClient, pass_salt)
                 if (check_hash != inputHash):
                     return web.Response(text=json.dumps({"error": True, "data": { "msg": "hash incorrect" }}),
@@ -86,16 +88,16 @@ class sender():
                             case "sms":
                                 await self.runtimeClientUpdate(inputClient)
                             case "mailing":
-                                cur.execute("update clients_settings set mailing_status = %s where id = %s", (inputStatus, inputClient))
-                                con.commit()
+                                await cur.execute("update clients_settings set mailing_status = %s where id = %s", (inputStatus, inputClient))
+                                await con.commit()
                                 await self.runtimeClientUpdate(inputClient)
                         return web.Response(text=json.dumps({"error": False, "data": { "msg": "Update status success", "status": inputStatus, "client": inputClient }}),
                                             headers=MultiDict({'content-type': 'application/json'}),
                                             status=200)
                     case "getcount":
                         self.logger.debug(f"Resume /clients/api request. Method {method}")
-                        cur.execute("select * from clients where id = %s", (inputClient))
-                        client_izzi = cur.fetchone()
+                        await cur.execute("select * from clients where id = %s", (inputClient))
+                        client_izzi = await cur.fetchone()
                         if (not client_izzi):
                             return web.Response(text=json.dumps({"error": True, "data": { "msg": "Not found client" }}),
                                                 headers=MultiDict({'content-type': 'application/json'}),
@@ -112,8 +114,8 @@ class sender():
                                             status=200)
                     case "deletequeue":
                         self.logger.debug(f"Resume /clients/api request. Method {method}")
-                        cur.execute("select * from clients where id = %s", (inputClient))
-                        client_izzi = cur.fetchone()
+                        await cur.execute("select * from clients where id = %s", (inputClient))
+                        client_izzi = await cur.fetchone()
                         if (not client_izzi):
                             return web.Response(text=json.dumps({"error": True, "data": { "msg": "Not found client" }}),
                                                 headers=MultiDict({'content-type': 'application/json'}),
@@ -130,35 +132,35 @@ class sender():
 
         self.app.add_routes(routes)
 
-    async def start(self):
-        self.logger.info(f"Start sender.py")
-        self.loop = asyncio.get_event_loop()
-        self.loop.create_task(self.startMain(), name=f"main_sender")
+    # async def start(self):
+    #     self.logger.info(f"Start sender.py")
+    #     self.loop = asyncio.get_event_loop()
+    #     self.loop.create_task(self.startMain(), name=f"main_sender")
 
     async def startMain(self):
         if self.db_workers:
             self.logger.info(f"Start main sender thread")
             while True:
                 try:
-                    con = pymysql.connect(host=str(self.db['host']), 
+                    con = await aiomysql.connect(host=str(self.db['host']), 
                                         port=int(self.db['port']), 
                                         user=str(self.db['login']), 
-                                        passwd=str(self.db['pass']), 
+                                        password=str(self.db['pass']), 
                                         db=str(self.db['name']), 
                                         charset='utf8mb4',
-                                        cursorclass=pymysql.cursors.DictCursor)
-                    cur = con.cursor()
-                    cur.execute("select m.client_id from messages m where m.status = 0 \
+                                        cursorclass=aiomysql.cursors.DictCursor)
+                    cur = await con.cursor()
+                    await cur.execute("select m.client_id from messages m where m.status = 0 \
                                 and (m.client_id in (select client_id from wapi_kreds where status = 1 and client_id = m.client_id) \
                                 or (m.client_id in (select client_id from sms_kreds where sms_count > 0))) \
                                 and (select timeto from clients where id = m.client_id) >= unix_timestamp(now()) \
                                 group by 1")
-                    clients = cur.fetchall()
+                    clients = await cur.fetchall()
                     for c in clients:
                         if (c['client_id'] not in self.clients_in_work_main):
                             self.loop.create_task(self.work_main(c['client_id']), name=f"worker_{c['client_id']}")
                             self.clients_in_work_main.append(c['client_id'])
-                    cur.close()
+                    await cur.close()
                     con.close()
                     await asyncio.sleep(self.timeout_main)
                 except Exception as e:
@@ -170,26 +172,26 @@ class sender():
             self.logger.info(f"Start adds sender thread")
             while True:
                 try:
-                    con = pymysql.connect(host=str(self.db['host']), 
+                    con = await aiomysql.connect(host=str(self.db['host']), 
                                         port=int(self.db['port']), 
                                         user=str(self.db['login']), 
-                                        passwd=str(self.db['pass']), 
+                                        password=str(self.db['pass']), 
                                         db=str(self.db['name']), 
                                         charset='utf8mb4',
-                                        cursorclass=pymysql.cursors.DictCursor)
-                    cur = con.cursor()
-                    cur.execute("select m.client_id from messages m where m.status = 100 \
+                                        cursorclass=aiomysql.cursors.DictCursor)
+                    cur = await con.cursor()
+                    await cur.execute("select m.client_id from messages m where m.status = 100 \
                                 and (m.client_id in (select client_id from wapi_kreds where status = 1 and client_id = m.client_id) \
                                 or (m.client_id in (select client_id from sms_kreds where sms_count > 0)))\
                                 and m.client_id in (select client_id from clients_settings where mailing_status = 1 and client_id = m.client_id) \
                                 and (select timeto from clients where id = m.client_id) >= unix_timestamp(now()) \
                                 group by 1")
-                    clients = cur.fetchall()
+                    clients = await cur.fetchall()
                     for c in clients:
                         if (c['client_id'] not in self.clients_in_work_adds):
                             self.loop.create_task(self.work_adds(c['client_id']), name=f"worker_{c['client_id']}")
                             self.clients_in_work_adds.append(c['client_id'])
-                    cur.close()
+                    await cur.close()
                     con.close()
                     await asyncio.sleep(self.timeout_adds)
                 except Exception as e:
@@ -202,45 +204,44 @@ class sender():
                 # Тут ведем обработку сообщений - отправка!!!
                 yc = yclients()
                 self.logger.info(f"[main] work with client {client_id}")
-                con = pymysql.connect(host=str(self.db['host']), 
+                con = await aiomysql.connect(host=str(self.db['host']), 
                                     port=int(self.db['port']), 
                                     user=str(self.db['login']), 
-                                    passwd=str(self.db['pass']), 
+                                    password=str(self.db['pass']), 
                                     db=str(self.db['name']), 
                                     charset='utf8mb4',
-                                    cursorclass=pymysql.cursors.DictCursor)
-                cur = con.cursor()
+                                    cursorclass=aiomysql.cursors.DictCursor)
+                cur = await con.cursor()
 
-                cur.execute("select * from clients where id = %s and unix_timestamp(now()) < timeto", 
+                await cur.execute("select * from clients where id = %s and unix_timestamp(now()) < timeto", 
                             (client_id))
-                client = cur.fetchone()
-                cur.execute("select id, yc_id, wa_id, client_id, phone, message, status, ceil(LENGTH(message)/70) as count_sms from messages \
+                client = await cur.fetchone()
+                await cur.execute("select id, yc_id, wa_id, client_id, phone, message, status, ceil(LENGTH(message)/70) as count_sms from messages \
                             where status = 0 and client_id = %s limit 1",
                             (client_id))
-                message = cur.fetchone()
-                cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
+                message = await cur.fetchone()
+                await cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
                             (client_id))
-                kreds_whatsapp = cur.fetchone()
-                cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
+                kreds_whatsapp = await cur.fetchone()
+                await cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
                             (client_id))
-                kreds_sms = cur.fetchone()
-                cur.execute("select cascade_settings from clients_settings where client_id = %s", 
+                kreds_sms = await cur.fetchone()
+                await cur.execute("select cascade_settings from clients_settings where client_id = %s", 
                             (client_id))
-                cascade_settings = json.loads(cur.fetchone()['cascade_settings'])
+                cascade_settings = json.loads((await cur.fetchone())['cascade_settings'])
                 cascade_settings_sorted = await self.sortCond(cascade_settings)
 
                 if (not client):
                     # Отправка в YC, что абонента либо нет, либо заблочен
-                    cur.execute("select * from clients where id = %s", 
+                    await cur.execute("select * from clients where id = %s", 
                             (client_id))
-                    client = cur.fetchone()
+                    client = await cur.fetchone()
                     if (len(client) > 0):
                         self.logger.error(f"Client in block")
                         await yc.sendResponse(client['token'], message['yc_id'], 52)
                     else:
                         self.logger.error(f"Not exist client. Ignore")
 
-                    cur.close()
                     con.close()
                     self.clients_in_work_main.remove(client_id)
                     break
@@ -279,9 +280,9 @@ class sender():
                                                 # Есть whatsap, высылаем сообщение
                                                 send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
                                                 if ("idMessage" in send_wa) or ("idQueue" in send_wa):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_wa['idMessage'], message['id']))
-                                                    con.commit()
+                                                    await con.commit()
                                                     await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                     self.logger.debug(f"Send message {key}. Result: {send_wa}")
                                                     send_flag = True
@@ -299,9 +300,9 @@ class sender():
                                                 # Есть whatsap, высылаем сообщение
                                                 send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
                                                 if ("idMessage" in send_wa) or ("idQueue" in send_wa):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_wa['idMessage'], message['id']))
-                                                    con.commit()
+                                                    await con.commit()
                                                     await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                     self.logger.debug(f"Send message {key}. Result: {send_wa}")
                                                     send_flag = True
@@ -315,32 +316,39 @@ class sender():
                                 case 1:
                                     if (kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_sms['idMessage'], message['id']))
-                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                await cur.execute("update sms_kreds set sms_count = sms_count - %s \
                                                             where client_id = %s", 
                                                             (message['count_sms'], client_id))
-                                                con.commit()
+                                                await con.commit()
                                                 await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                 self.logger.debug(f"Send message {key} success")
                                                 send_flag = True
                                 case 2:
                                     if (not send_flag and kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_sms['idMessage'], message['id']))
-                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                await cur.execute("update sms_kreds set sms_count = sms_count - %s \
                                                             where client_id = %s", 
                                                             (message['count_sms'], client_id))
-                                                con.commit()
+                                                await con.commit()
                                                 await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                 self.logger.debug(f"Send message {key} sucsess")
                                                 send_flag = True
@@ -349,14 +357,13 @@ class sender():
 
                 # Апдейт статуса на неуспех
                 if (not send_flag):
-                    cur.execute("update messages set status = 3, wa_id = %s where id = %s", 
+                    await cur.execute("update messages set status = 3, wa_id = %s where id = %s", 
                                 ("Unknown_error", message['id']))
-                    con.commit()
+                    await con.commit()
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
                     
                 # Закрываем сессию и чистим список клиентов для отправки
                 self.clients_in_work_main.remove(client_id)
-                cur.close()
                 con.close()
                 self.logger.info(f"[main] end work with client {client_id}")
                 break
@@ -374,45 +381,44 @@ class sender():
                 # Тут ведем обработку сообщений - отправка!!!
                 yc = yclients()
                 self.logger.info(f"[adds] work with client {client_id}")
-                con = pymysql.connect(host=str(self.db['host']), 
+                con = await aiomysql.connect(host=str(self.db['host']), 
                                     port=int(self.db['port']), 
                                     user=str(self.db['login']), 
-                                    passwd=str(self.db['pass']), 
+                                    password=str(self.db['pass']), 
                                     db=str(self.db['name']), 
                                     charset='utf8mb4',
-                                    cursorclass=pymysql.cursors.DictCursor)
-                cur = con.cursor()
+                                    cursorclass=aiomysql.cursors.DictCursor)
+                cur = await con.cursor()
 
-                cur.execute("select * from clients where id = %s and unix_timestamp(now()) < timeto", 
+                await cur.execute("select * from clients where id = %s and unix_timestamp(now()) < timeto", 
                             (client_id))
-                client = cur.fetchone()
-                cur.execute("select id, yc_id, wa_id, client_id, phone, message, status, ceil(LENGTH(message)/70) as count_sms from messages \
+                client = await cur.fetchone()
+                await cur.execute("select id, yc_id, wa_id, client_id, phone, message, status, ceil(LENGTH(message)/70) as count_sms from messages \
                             where status = 100 and client_id = %s limit 1",
                             (client_id))
-                message = cur.fetchone()
-                cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
+                message = await cur.fetchone()
+                await cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
                             (client_id))
-                kreds_whatsapp = cur.fetchone()
-                cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
+                kreds_whatsapp = await cur.fetchone()
+                await cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
                             (client_id))
-                kreds_sms = cur.fetchone()
-                cur.execute("select cascade_settings from clients_settings where client_id = %s", 
+                kreds_sms = await cur.fetchone()
+                await cur.execute("select cascade_settings from clients_settings where client_id = %s", 
                             (client_id))
-                cascade_settings = json.loads(cur.fetchone()['cascade_settings'])
+                cascade_settings = json.loads((await cur.fetchone())['cascade_settings'])
                 cascade_settings_sorted = await self.sortCond(cascade_settings)
 
                 if (not client):
                     # Отправка в YC, что абонента либо нет, лиюо заблочен
-                    cur.execute("select * from clients where id = %s", 
+                    await cur.execute("select * from clients where id = %s", 
                             (client_id))
-                    client = cur.fetchone()
+                    client = await cur.fetchone()
                     if (len(client) > 0):
                         self.logger.error(f"Client in block")
                         await yc.sendResponse(client['token'], message['yc_id'], 52)
                     else:
                         self.logger.error(f"Not exist client. Ignore")
 
-                    cur.close()
                     con.close()
                     self.clients_in_work_adds.remove(client_id)
                     break
@@ -451,9 +457,9 @@ class sender():
                                                 # Есть whatsap, высылаем сообщение
                                                 send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
                                                 if ("idMessage" in send_wa) or ("idQueue" in send_wa):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_wa['idMessage'], message['id']))
-                                                    con.commit()
+                                                    await con.commit()
                                                     await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                     self.logger.debug(f"Send message {key}. Result: {send_wa}")
                                                     send_flag = True
@@ -471,9 +477,9 @@ class sender():
                                                 # Есть whatsap, высылаем сообщение
                                                 send_wa = await wap.SendMessage(f"{message['phone']}@c.us", message['message'])
                                                 if ("idMessage" in send_wa) or ("idQueue" in send_wa):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_wa['idMessage'], message['id']))
-                                                    con.commit()
+                                                    await con.commit()
                                                     await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                     self.logger.debug(f"Send message {key}. Result: {send_wa}")
                                                     send_flag = True
@@ -487,32 +493,38 @@ class sender():
                                 case 1:
                                     if (kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_sms['idMessage'], message['id']))
-                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                await cur.execute("update sms_kreds set sms_count = sms_count - %s \
                                                             where client_id = %s", 
                                                             (message['count_sms'], client_id))
-                                                con.commit()
+                                                await con.commit()
                                                 await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                 self.logger.debug(f"Send message {key} success")
                                                 send_flag = True
                                 case 2:
                                     if (not send_flag and kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
-                                                    cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
+                                                    await cur.execute("update messages set status = 1, wa_id = %s where id = %s", 
                                                                 (send_sms['idMessage'], message['id']))
-                                                cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                                await cur.execute("update sms_kreds set sms_count = sms_count - %s \
                                                             where client_id = %s", 
                                                             (message['count_sms'], client_id))
-                                                con.commit()
+                                                await con.commit()
                                                 await yc.sendResponse(client['token'], message['yc_id'], 4)
                                                 self.logger.debug(f"Send message {key} sucsess")
                                                 send_flag = True
@@ -521,14 +533,13 @@ class sender():
 
                 # Апдейт статуса на неуспех
                 if (not send_flag):
-                    cur.execute("update messages set status = 3, wa_id = %s where id = %s", 
+                    await cur.execute("update messages set status = 3, wa_id = %s where id = %s", 
                                 ("Unknown_error", message['id']))
-                    con.commit()
+                    await con.commit()
                     await yc.sendResponse(client['token'], message['yc_id'], 2)
                 
                 # Закрываем сессию и чистим список клиентов для отправки
                 self.clients_in_work_adds.remove(client_id)
-                cur.close()
                 con.close()
                 self.logger.info(f"[adds] end work with client {client_id}")
                 break
@@ -713,17 +724,16 @@ class sender():
         self.logger.info(f"Start worker thread")
         while True:
             try:
-                con = pymysql.connect(host=str(self.db['host']), 
+                con = await aiomysql.connect(host=str(self.db['host']), 
                                     port=int(self.db['port']), 
                                     user=str(self.db['login']), 
-                                    passwd=str(self.db['pass']), 
+                                    password=str(self.db['pass']), 
                                     db=str(self.db['name']), 
                                     charset='utf8mb4',
-                                    cursorclass=pymysql.cursors.DictCursor)
-                cur = con.cursor()
-                cur.execute("select id, token from clients where timeto >= unix_timestamp(now())")
-                clients = cur.fetchall()
-                cur.close()
+                                    cursorclass=aiomysql.cursors.DictCursor)
+                cur = await con.cursor()
+                await cur.execute("select id, token from clients where timeto >= unix_timestamp(now())")
+                clients = await cur.fetchall()
                 con.close()
                 array = []
                 for c in clients:
@@ -761,45 +771,46 @@ class sender():
         
         return md5_hex 
 
-    def runtimeClientCreate(self):
+    async def runtimeClientCreate(self):
         runtime_clients = {}
-        con = pymysql.connect(host=str(self.db['host']), 
+        con = await aiomysql.connect(host=str(self.db['host']), 
                             port=int(self.db['port']), 
                             user=str(self.db['login']), 
-                            passwd=str(self.db['pass']), 
+                            password=str(self.db['pass']), 
                             db=str(self.db['name']), 
                             charset='utf8mb4',
-                            cursorclass=pymysql.cursors.DictCursor)
-        cur = con.cursor()
-        cur.execute("select id from clients")
-        clients = cur.fetchall()
+                            cursorclass=aiomysql.cursors.DictCursor)
+        cur = await con.cursor()
+        await cur.execute("select id from clients")
+        clients = await cur.fetchall()
         for c in clients:
-            cur.execute("SELECT w.status as wapi, if(s.sms_count > 0, 1, 0) as sms, c.mailing_status as mailing, cl.token as token, cl.id as id FROM wapi_kreds w \
+            await cur.execute("SELECT w.status as wapi, if(s.sms_count > 0, 1, 0) as sms, c.mailing_status as mailing, cl.token as token, cl.id as id FROM wapi_kreds w \
                         join sms_kreds s on s.client_id = w.client_id \
                         join clients_settings c on c.client_id = w.client_id \
                         join clients cl on cl.id = c.client_id \
                         where w.client_id = %s", (c['id']))
-            client = cur.fetchone()
+            client = await cur.fetchone()
             token = client['token']
             del client['token']
             runtime_clients[token] = client
+        self.runtime_clients = runtime_clients
         return runtime_clients
 
     async def runtimeClientUpdate(self, client_id):
-        con = pymysql.connect(host=str(self.db['host']), 
+        con = await aiomysql.connect(host=str(self.db['host']), 
                             port=int(self.db['port']), 
                             user=str(self.db['login']), 
-                            passwd=str(self.db['pass']), 
+                            password=str(self.db['pass']), 
                             db=str(self.db['name']), 
                             charset='utf8mb4',
-                            cursorclass=pymysql.cursors.DictCursor)
-        cur = con.cursor()
-        cur.execute("SELECT w.status as wapi, if(s.sms_count > 0, 1, 0) as sms, c.mailing_status as mailing, cl.token as token, cl.id as id FROM wapi_kreds w \
+                            cursorclass=aiomysql.cursors.DictCursor)
+        cur = await con.cursor()
+        await cur.execute("SELECT w.status as wapi, if(s.sms_count > 0, 1, 0) as sms, c.mailing_status as mailing, cl.token as token, cl.id as id FROM wapi_kreds w \
                     join sms_kreds s on s.client_id = w.client_id \
                     join clients_settings c on c.client_id = w.client_id \
                     join clients cl on cl.id = c.client_id \
                     where w.client_id = %s", (client_id))
-        client = cur.fetchone()
+        client = await cur.fetchone()
         token = client['token']
         self.runtime_clients[token] = cur.fetchone()
 
@@ -813,18 +824,18 @@ class sender():
         token = delivery_callback_url.split('/')[-1]
         # Тут ведем обработку сообщений - отправка!!!
         yc = yclients()
-        con = pymysql.connect(host=str(self.db['host']), 
+        con = await aiomysql.connect(host=str(self.db['host']), 
                             port=int(self.db['port']), 
                             user=str(self.db['login']), 
-                            passwd=str(self.db['pass']), 
+                            password=str(self.db['pass']), 
                             db=str(self.db['name']), 
                             charset='utf8mb4',
-                            cursorclass=pymysql.cursors.DictCursor)
-        cur = con.cursor()
+                            cursorclass=aiomysql.cursors.DictCursor)
+        cur = await con.cursor()
 
-        cur.execute("select * from clients where token = %s and unix_timestamp(now()) < timeto", 
+        await cur.execute("select * from clients where token = %s and unix_timestamp(now()) < timeto", 
                     (token))
-        client = cur.fetchone()
+        client = await cur.fetchone()
         self.logger.info(f"[{type}] work with client {client['id']}")
 
         if (not client):
@@ -878,17 +889,17 @@ class sender():
         #         #     self.logger.error(f"Error in start producer_adds thread. Message: {e}")
         #         return
 
-        cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
+        await cur.execute("select * from wapi_kreds where client_id = %s and status = 1", 
                     (client['id']))
-        kreds_whatsapp = cur.fetchone()
+        kreds_whatsapp = await cur.fetchone()
 
-        cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
+        await cur.execute("select * from sms_kreds where client_id = %s and sms_count > 0", 
                     (client['id']))
-        kreds_sms = cur.fetchone()
+        kreds_sms = await cur.fetchone()
 
-        cur.execute("select cascade_settings from clients_settings where client_id = %s", 
+        await cur.execute("select cascade_settings from clients_settings where client_id = %s", 
                     (client['id']))
-        cascade_settings = json.loads(cur.fetchone()['cascade_settings'])
+        cascade_settings = json.loads((await cur.fetchone())['cascade_settings'])
         cascade_settings_sorted = await self.sortCond(cascade_settings)
 
         send_flag = False
@@ -925,10 +936,10 @@ class sender():
                                         # Есть whatsap, высылаем сообщение
                                         send_wa = await wap.SendMessage(f"{phone}@c.us", text)
                                         if ("idMessage" in send_wa) or ("idQueue" in send_wa):
-                                            cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
+                                            await cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
                                                         values (%s, %s, %s, %s, %s, %s, %s)", (yc_id, send_wa['idMessage'], client['id'], phone, 
                                                                                                 text, 1, None))
-                                            con.commit()
+                                            await con.commit()
                                             await yc.sendResponse(client['token'], yc_id, 4)
                                             self.logger.debug(f"Send message {key}. Result: {send_wa}")
                                             send_flag = True
@@ -946,10 +957,10 @@ class sender():
                                         # Есть whatsap, высылаем сообщение
                                         send_wa = await wap.SendMessage(f"{phone}@c.us", text)
                                         if ("idMessage" in send_wa) or ("idQueue" in send_wa):
-                                            cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
+                                            await cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
                                                         values (%s, %s, %s, %s, %s, %s, %s)", (yc_id, send_wa['idMessage'], client['id'], phone, 
                                                                                                 text, 1, None))
-                                            con.commit()
+                                            await con.commit()
                                             await yc.sendResponse(client['token'], yc_id, 4)
                                             self.logger.debug(f"Send message {key}. Result: {send_wa}")
                                             send_flag = True
@@ -967,13 +978,13 @@ class sender():
                                 self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                 if ("idMessage" in send_sms):
                                         if (not already_send):
-                                            cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
+                                            await cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
                                                         values (%s, %s, %s, %s, %s, %s, %s)", (yc_id, send_sms['idMessage'], client['id'], phone, 
                                                                                                 text, 1, None))
-                                        cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                        await cur.execute("update sms_kreds set sms_count = sms_count - %s \
                                                     where client_id = %s", 
                                                     (count_sms, client['id']))
-                                        con.commit()
+                                        await con.commit()
                                         await yc.sendResponse(client['token'], yc_id, 4)
                                         self.logger.debug(f"Send message {key} success")
                                         send_flag = True
@@ -984,13 +995,13 @@ class sender():
                                 self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                 if ("idMessage" in send_sms):
                                         if (not already_send):
-                                            cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
+                                            await cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
                                                         values (%s, %s, %s, %s, %s, %s, %s)", (yc_id, send_sms['idMessage'], client['id'], phone, 
                                                                                                 text, 1, None))
-                                        cur.execute("update sms_kreds set sms_count = sms_count - %s \
+                                        await cur.execute("update sms_kreds set sms_count = sms_count - %s \
                                                     where client_id = %s", 
                                                     (count_sms, client['id']))
-                                        con.commit()
+                                        await con.commit()
                                         await yc.sendResponse(client['token'], yc_id, 4)
                                         self.logger.debug(f"Send message {key} sucsess")
                                         send_flag = True
@@ -999,14 +1010,13 @@ class sender():
 
         # Апдейт статуса на неуспех
         if (not send_flag):
-            cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
+            await cur.execute("insert into messages (yc_id, wa_id, client_id, phone, message, status, reason) \
                         values (%s, %s, %s, %s, %s, %s, %s)", (yc_id, "Unknown_error", client['id'], phone, 
                                                                 text, 1, None))
-            con.commit()
+            await con.commit()
             await yc.sendResponse(client['token'], yc_id, 2)
         
         # Закрываем сессию и чистим список клиентов для отправки
-        cur.close()
         con.close()
         self.logger.info(f"[{type}] end work with client {client['id']}")
         return True

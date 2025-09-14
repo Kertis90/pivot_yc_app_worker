@@ -137331,3 +137331,577 @@
 2024-10-09 16:53:12,792 DEBUG    [                     log():607] [192.168.1.117:60433 -> 95.163.221.169:6650] Handling incoming command: PONG
 2024-10-09 16:53:12,792 DEBUG    [                     log():607] [192.168.1.117:60433 -> 95.163.221.169:6650] Received response to ping message
 2024-10-09 16:53:13,261 DEBUG    [                     log():607] [192.168.1.117:60435 -> 95.163.221.169:6650] Sending ping message
+2024-12-03 10:53:44,027 INFO     [                startApi():47 ] Start API thread
+2024-12-03 10:53:44,029 INFO     [                  worker():714] Start worker thread
+2024-12-03 10:53:44,043 INFO     [        startMain_pulsar():546] Start Main_pulsar thread
+2024-12-03 10:53:44,043 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:44,044 WARNING  [                     log():607] BatchReceivePolicy maxNumMessages and maxNumBytes is less than 0. Reset to default: maxNumMessage(-1), maxNumBytes(10 * 1024 * 10)
+2024-12-03 10:53:44,044 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:44,044 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:44,045 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:44,045 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:44,045 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:44,046 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:44,046 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:44,156 INFO     [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:44,267 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:44,268 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:44,268 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:44,268 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:44,380 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:44,380 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:44,382 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:44,382 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015625808C10
+2024-12-03 10:53:44,383 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:44,493 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:44,493 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:44,493 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:44,494 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:44,494 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:44,494 DEBUG    [                     log():607] Creating Consumer for - 000001562686DDB0 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:44,495 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:44,495 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:44,495 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015625808C10
+2024-12-03 10:53:44,605 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:44,605 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:44,605 DEBUG    [                     log():607] [192.168.1.122:57974 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:44,606 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57974 -> 95.163.221.169:6650] 
+2024-12-03 10:53:44,606 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:44,606 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:44,607 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:44,607 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:44,607 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:44,715 INFO     [                     log():607] [192.168.1.122:57977 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:44,825 DEBUG    [                     log():607] [192.168.1.122:57977 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:44,825 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:44,825 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:44,826 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57977 -> 95.163.221.169:6650] 
+2024-12-03 10:53:44,941 DEBUG    [                     log():607] [192.168.1.122:57977 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:44,942 DEBUG    [                     log():607] [192.168.1.122:57977 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:44,942 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57977 -> 95.163.221.169:6650] 
+2024-12-03 10:53:44,942 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:44,942 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:44,943 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:44,943 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:44,943 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:49,953 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Closing consumer for topic persistent://m1/yclients_messages_main/sadasdasdasd
+2024-12-03 10:53:49,964 DEBUG    [                     log():607] Ignoring timer cancelled event, code[asio.system:995]
+2024-12-03 10:53:50,073 DEBUG    [                     log():607] [192.168.1.122:57977 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:50,073 DEBUG    [                     log():607] [192.168.1.122:57977 -> 95.163.221.169:6650] Received success response from server. req_id: 1
+2024-12-03 10:53:50,073 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Closed consumer 0
+2024-12-03 10:53:50,074 DEBUG    [                     log():607] Closing the consumer for partition - persistent://m1/yclients_messages_main/sadasdasdasd numConsumersLeft - 0
+2024-12-03 10:53:50,074 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] ~ConsumerImpl
+2024-12-03 10:53:50,076 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,076 INFO     [        startMain_pulsar():546] Start Main_pulsar thread
+2024-12-03 10:53:50,077 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,077 INFO     [        startMain_pulsar():546] Start Main_pulsar thread
+2024-12-03 10:53:50,078 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,079 INFO     [        startMain_pulsar():546] Start Main_pulsar thread
+2024-12-03 10:53:50,079 INFO     [        startMain_pulsar():546] Start Main_pulsar thread
+2024-12-03 10:53:50,079 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,079 INFO     [        startMain_pulsar():546] Start Main_pulsar thread
+2024-12-03 10:53:50,079 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,080 INFO     [        startAdds_pulsar():621] Start Adds_pulsar thread
+2024-12-03 10:53:50,080 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,080 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:50,080 WARNING  [                     log():607] BatchReceivePolicy maxNumMessages and maxNumBytes is less than 0. Reset to default: maxNumMessage(-1), maxNumBytes(10 * 1024 * 10)
+2024-12-03 10:53:50,081 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:50,081 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:50,081 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:50,081 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:50,082 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:50,082 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:50,082 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:50,193 INFO     [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:50,306 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:50,306 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:50,306 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:50,306 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_adds
+2024-12-03 10:53:50,417 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:50,418 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:50,418 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:50,418 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 000001562580AEC0
+2024-12-03 10:53:50,419 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:50,531 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:50,531 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:50,531 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_adds/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:50,532 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:50,532 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:50,532 DEBUG    [                     log():607] Creating Consumer for - 000001562686E530 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_adds/.* - Subscription - adds-izzi_con]
+2024-12-03 10:53:50,532 INFO     [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:50,532 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_adds/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:50,532 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 000001562580AEC0
+2024-12-03 10:53:50,645 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:50,645 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:50,645 DEBUG    [                     log():607] [192.168.1.122:57978 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:50,645 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_adds/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57978 -> 95.163.221.169:6650] 
+2024-12-03 10:53:50,645 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:50,646 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:50,646 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:50,646 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:50,646 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:50,755 INFO     [                     log():607] [192.168.1.122:57979 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:50,866 DEBUG    [                     log():607] [192.168.1.122:57979 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:50,866 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:50,866 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:50,867 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Connected to broker: [192.168.1.122:57979 -> 95.163.221.169:6650] 
+2024-12-03 10:53:50,979 DEBUG    [                     log():607] [192.168.1.122:57979 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:50,979 DEBUG    [                     log():607] [192.168.1.122:57979 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:50,979 INFO     [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Created consumer on broker [192.168.1.122:57979 -> 95.163.221.169:6650] 
+2024-12-03 10:53:50,979 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:50,979 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:50,980 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:50,980 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_adds/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:50,980 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:55,994 INFO     [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Closing consumer for topic persistent://m1/yclients_messages_adds/sadasdasdasd
+2024-12-03 10:53:55,994 DEBUG    [                     log():607] Ignoring timer cancelled event, code[asio.system:995]
+2024-12-03 10:53:56,102 DEBUG    [                     log():607] [192.168.1.122:57979 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,103 DEBUG    [                     log():607] [192.168.1.122:57979 -> 95.163.221.169:6650] Received success response from server. req_id: 1
+2024-12-03 10:53:56,103 INFO     [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Closed consumer 0
+2024-12-03 10:53:56,103 DEBUG    [                     log():607] Closing the consumer for partition - persistent://m1/yclients_messages_adds/sadasdasdasd numConsumersLeft - 0
+2024-12-03 10:53:56,103 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] ~ConsumerImpl
+2024-12-03 10:53:56,104 DEBUG    [                     log():607] Using Binary Lookup
+2024-12-03 10:53:56,106 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,107 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,107 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,107 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,107 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,108 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,108 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,108 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,109 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,109 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,109 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,109 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,110 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,110 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,110 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,110 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,110 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,111 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,111 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,111 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,112 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,112 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,112 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,112 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,113 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,113 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,113 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,113 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,114 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,115 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,115 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,115 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,115 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,115 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,116 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,116 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,217 INFO     [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:56,221 INFO     [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:56,221 INFO     [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:56,221 INFO     [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:56,225 INFO     [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:56,226 INFO     [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:56,321 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,321 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,322 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,322 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:56,326 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,326 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,326 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,327 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,327 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,327 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,327 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,327 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,328 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:56,328 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:56,328 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,328 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:56,335 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,335 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,335 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,335 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,336 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:56,336 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,336 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,336 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_main
+2024-12-03 10:53:56,424 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:56,424 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:56,425 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,425 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626942FD0
+2024-12-03 10:53:56,425 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:56,433 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:56,433 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:56,434 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,434 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:56,434 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 00000156269446F0
+2024-12-03 10:53:56,434 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:56,435 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:56,435 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:56,435 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,436 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:56,436 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,436 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626940D20
+2024-12-03 10:53:56,436 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626942440
+2024-12-03 10:53:56,437 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:56,437 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:56,445 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:56,446 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:56,446 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:56,446 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626943B60
+2024-12-03 10:53:56,447 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:56,447 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:56,447 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,447 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,447 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 00000156269418B0
+2024-12-03 10:53:56,448 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:56,527 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:56,528 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:56,528 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:56,528 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,528 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:56,529 DEBUG    [                     log():607] Creating Consumer for - 000001562686CEB0 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:56,529 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:56,529 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:56,529 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626942FD0
+2024-12-03 10:53:56,540 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:56,540 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:56,540 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:56,541 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,541 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:56,541 DEBUG    [                     log():607] Creating Consumer for - 000001562686CBE0 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:56,541 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:56,542 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:56,542 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 00000156269446F0
+2024-12-03 10:53:56,542 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:56,542 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:56,542 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:56,543 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,543 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:56,543 DEBUG    [                     log():607] Creating Consumer for - 000001562686E710 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:56,543 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:56,543 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:56,543 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:56,544 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:56,544 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:56,545 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626940D20
+2024-12-03 10:53:56,545 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,545 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:56,545 DEBUG    [                     log():607] Creating Consumer for - 000001562686D270 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:56,545 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:56,545 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:56,545 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626942440
+2024-12-03 10:53:56,556 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:56,556 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:56,556 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:56,556 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,557 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:56,557 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:56,557 DEBUG    [                     log():607] Creating Consumer for - 000001562686E350 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:56,557 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:56,557 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:56,558 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:56,558 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:56,558 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 0000015626943B60
+2024-12-03 10:53:56,558 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,558 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:56,559 DEBUG    [                     log():607] Creating Consumer for - 000001562686CFA0 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_main/.* - Subscription - main-izzi_con]
+2024-12-03 10:53:56,559 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:56,559 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_main/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:56,559 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 00000156269418B0
+2024-12-03 10:53:56,631 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:56,631 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:56,632 DEBUG    [                     log():607] [192.168.1.122:57983 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:56,632 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57983 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,632 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,632 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,632 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,633 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,633 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,646 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:56,647 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:56,647 DEBUG    [                     log():607] [192.168.1.122:57985 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:56,647 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57985 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,647 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,647 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,648 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,648 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,648 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,649 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:56,650 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:56,650 DEBUG    [                     log():607] [192.168.1.122:57982 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:56,650 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57982 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,650 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,650 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,651 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,651 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:56,651 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,651 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:56,652 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,652 DEBUG    [                     log():607] [192.168.1.122:57981 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:56,652 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57981 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,652 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,653 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,653 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,653 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,654 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,668 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:56,668 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:56,668 DEBUG    [                     log():607] [192.168.1.122:57986 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:56,668 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57986 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,668 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,669 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,669 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:56,669 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:56,669 DEBUG    [                     log():607] [192.168.1.122:57984 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:56,670 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,670 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_main/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57984 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,670 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,670 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,671 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,671 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,672 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,672 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,673 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,741 INFO     [                     log():607] [192.168.1.122:57987 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:56,756 INFO     [                     log():607] [192.168.1.122:57988 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:56,758 INFO     [                     log():607] [192.168.1.122:57990 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:56,759 INFO     [                     log():607] [192.168.1.122:57989 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:56,779 INFO     [                     log():607] [192.168.1.122:57991 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:56,780 INFO     [                     log():607] [192.168.1.122:57992 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:56,850 DEBUG    [                     log():607] [192.168.1.122:57987 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,850 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,850 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,850 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57987 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,860 DEBUG    [                     log():607] [192.168.1.122:57990 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,860 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,860 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,861 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57990 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,864 DEBUG    [                     log():607] [192.168.1.122:57988 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,864 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,864 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,864 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57988 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,865 DEBUG    [                     log():607] [192.168.1.122:57989 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,866 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,866 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,866 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57989 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,887 DEBUG    [                     log():607] [192.168.1.122:57992 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,887 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,887 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,888 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57992 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,888 DEBUG    [                     log():607] [192.168.1.122:57991 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:56,888 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:56,888 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:56,888 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Connected to broker: [192.168.1.122:57991 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,962 DEBUG    [                     log():607] [192.168.1.122:57987 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,962 DEBUG    [                     log():607] [192.168.1.122:57987 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:56,962 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57987 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,963 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:56,963 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:56,963 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:56,963 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:56,963 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:56,964 WARNING  [                     log():607] Ignore invalid domain: persistent, use the RegexSubscriptionMode parameter to set the topic type
+2024-12-03 10:53:56,964 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:56,964 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:56,964 INFO     [                     log():607] Created connection for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:56,965 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:56,965 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:56,966 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:56,967 DEBUG    [                     log():607] [192.168.1.122:57990 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,967 DEBUG    [                     log():607] [192.168.1.122:57990 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:56,967 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57990 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,968 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:56,968 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:56,968 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:56,968 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:56,968 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:56,973 DEBUG    [                     log():607] [192.168.1.122:57988 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,973 DEBUG    [                     log():607] [192.168.1.122:57989 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,974 DEBUG    [                     log():607] [192.168.1.122:57988 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:56,974 DEBUG    [                     log():607] [192.168.1.122:57989 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:56,974 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57988 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,974 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57989 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,974 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:56,974 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:56,975 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:56,975 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:56,975 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:56,975 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:56,976 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:56,976 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:56,976 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:56,976 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:56,997 DEBUG    [                     log():607] [192.168.1.122:57992 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,997 DEBUG    [                     log():607] [192.168.1.122:57992 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:56,998 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57992 -> 95.163.221.169:6650] 
+2024-12-03 10:53:56,998 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:56,998 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:56,998 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:56,999 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:56,999 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:56,999 DEBUG    [                     log():607] [192.168.1.122:57991 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:56,999 DEBUG    [                     log():607] [192.168.1.122:57991 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:57,000 INFO     [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Created consumer on broker [192.168.1.122:57991 -> 95.163.221.169:6650] 
+2024-12-03 10:53:57,000 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:57,000 DEBUG    [                     log():607] [persistent://m1/yclients_messages_main/sadasdasdasd, main-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:57,001 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:57,001 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_main/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:57,001 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:53:57,073 INFO     [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Connected to broker
+2024-12-03 10:53:57,180 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:57,180 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:57,180 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:57,180 DEBUG    [                     log():607] sendGetTopicsOfNamespaceRequest. requestId: 1 nsName: m1/yclients_messages_adds
+2024-12-03 10:53:57,287 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Handling incoming command: GET_TOPICS_OF_NAMESPACE_RESPONSE
+2024-12-03 10:53:57,287 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Received GetTopicsOfNamespaceResponse from server. req_id: 1 topicsSize1
+2024-12-03 10:53:57,288 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 00000156269480C0
+2024-12-03 10:53:57,288 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:57,288 DEBUG    [                     log():607] PatternMultiTopicsConsumerImpl start autoDiscoveryTimer_.
+2024-12-03 10:53:57,396 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Handling incoming command: PARTITIONED_METADATA_RESPONSE
+2024-12-03 10:53:57,396 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Received partition-metadata response from server. req_id: 2
+2024-12-03 10:53:57,396 DEBUG    [                     log():607] PartitionMetadataLookup response for persistent://m1/yclients_messages_adds/sadasdasdasd, lookup-broker-url 
+2024-12-03 10:53:57,396 DEBUG    [                     log():607] Run io_service in a single thread
+2024-12-03 10:53:57,397 DEBUG    [                     log():607] Created negative ack tracker with delay: 60000 ms - Timer interval: 20000
+2024-12-03 10:53:57,397 DEBUG    [                     log():607] Creating Consumer for - 0000015627959660 - [Muti Topics Consumer: TopicName - persistent://m1/yclients_messages_adds/.* - Subscription - adds-izzi_con]
+2024-12-03 10:53:57,397 INFO     [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Getting connection from pool
+2024-12-03 10:53:57,397 DEBUG    [                     log():607] find broker from pulsar://95.163.221.169:6650, authoritative: 0, topic: persistent://m1/yclients_messages_adds/sadasdasdasd, redirect count: 0
+2024-12-03 10:53:57,397 DEBUG    [                     log():607] Got connection from pool for pulsar://95.163.221.169:6650-pulsar://95.163.221.169:6650-0 use_count: 2 @ 00000156269480C0
+2024-12-03 10:53:57,506 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Handling incoming command: LOOKUP_RESPONSE
+2024-12-03 10:53:57,506 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3
+2024-12-03 10:53:57,506 DEBUG    [                     log():607] [192.168.1.122:57993 -> 95.163.221.169:6650] Received lookup response from server. req_id: 3 -- broker-url: pulsar://localhost:6650 -- broker-tls-url:  authoritative: 1 redirect: 1
+2024-12-03 10:53:57,506 INFO     [                     log():607] Lookup response for persistent://m1/yclients_messages_adds/sadasdasdasd, lookup-broker-url pulsar://localhost:6650, from [192.168.1.122:57993 -> 95.163.221.169:6650] 
+2024-12-03 10:53:57,506 INFO     [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Create ClientConnection, timeout=10000
+2024-12-03 10:53:57,507 INFO     [                     log():607] Created connection for pulsar://localhost:6650-pulsar://95.163.221.169:6650-0
+2024-12-03 10:53:57,507 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolving 95.163.221.169:6650
+2024-12-03 10:53:57,507 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Connecting to 95.163.221.169:6650...
+2024-12-03 10:53:57,507 DEBUG    [                     log():607] [<none> -> pulsar://95.163.221.169:6650] Resolved hostname 95.163.221.169 to 95.163.221.169:6650
+2024-12-03 10:53:57,614 INFO     [                     log():607] [192.168.1.122:57994 -> 95.163.221.169:6650] Connected to broker through proxy. Logical broker: pulsar://localhost:6650, proxy: , physical address:pulsar://95.163.221.169:6650
+2024-12-03 10:53:57,721 DEBUG    [                     log():607] [192.168.1.122:57994 -> 95.163.221.169:6650] Handling incoming command: CONNECTED
+2024-12-03 10:53:57,722 DEBUG    [                     log():607] Connection has max message size setting: 5242880
+2024-12-03 10:53:57,722 DEBUG    [                     log():607] Current max message size is: 5242880
+2024-12-03 10:53:57,722 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Connected to broker: [192.168.1.122:57994 -> 95.163.221.169:6650] 
+2024-12-03 10:53:57,831 DEBUG    [                     log():607] [192.168.1.122:57994 -> 95.163.221.169:6650] Handling incoming command: SUCCESS
+2024-12-03 10:53:57,832 DEBUG    [                     log():607] [192.168.1.122:57994 -> 95.163.221.169:6650] Received success response from server. req_id: 0
+2024-12-03 10:53:57,832 INFO     [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Created consumer on broker [192.168.1.122:57994 -> 95.163.221.169:6650] 
+2024-12-03 10:53:57,832 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Send initial flow permits: 1000
+2024-12-03 10:53:57,832 DEBUG    [                     log():607] [persistent://m1/yclients_messages_adds/sadasdasdasd, adds-izzi_con, 0] Send more permits: 1000
+2024-12-03 10:53:57,832 INFO     [                     log():607] Successfully Subscribed to a single partition of topic in TopicsConsumer. Partitions need to create : 0
+2024-12-03 10:53:57,832 DEBUG    [                     log():607] Subscribed to topic persistent://m1/yclients_messages_adds/sadasdasdasd in TopicsConsumer 
+2024-12-03 10:53:57,833 INFO     [                     log():607] Successfully Subscribed to Topics
+2024-12-03 10:54:33,598 INFO     [                startApi():47 ] Start API thread
+2024-12-03 10:54:33,599 INFO     [                  worker():714] Start worker thread
+2024-12-03 10:54:33,604 INFO     [               startMain():141] Start main sender thread
+2024-12-03 10:54:53,154 INFO     [                startApi():47 ] Start API thread
+2024-12-03 10:54:53,158 INFO     [                  worker():714] Start worker thread
+2024-12-03 10:54:53,166 INFO     [               startMain():141] Start main sender thread
+2024-12-03 10:54:53,171 INFO     [               startAdds():171] Start adds sender thread
+2024-12-03 10:55:23,656 INFO     [                startApi():47 ] Start API thread
+2024-12-03 10:55:23,657 INFO     [                  worker():714] Start worker thread
+2024-12-03 10:55:23,674 INFO     [               startMain():141] Start main sender thread
+2024-12-03 10:55:23,677 INFO     [               startAdds():171] Start adds sender thread
+2024-12-03 10:55:23,690 INFO     [               work_main():205] [main] work with client 1
+2024-12-03 10:55:23,714 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2024-12-03 10:55:23,714 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2024-12-03 10:55:24,407 DEBUG    [               work_main():277] Exist 79143996967: {'existsWhatsapp': True}
+2024-12-03 10:55:25,142 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-efd5c0c3-03d1-4db9-877e-ed8f936d086b'}
+2024-12-03 10:55:25,142 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2024-12-03 10:55:25,142 INFO     [               work_main():362] [main] end work with client 1
+2024-12-03 10:55:25,696 INFO     [               work_main():205] [main] work with client 1
+2024-12-03 10:55:25,723 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2024-12-03 10:55:25,723 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2024-12-03 10:55:25,723 DEBUG    [               work_main():277] Exist 120363149016425667: {'existsWhatsapp': True}
+2024-12-03 10:55:26,422 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-276c910c-b62e-4a57-bf63-126f3e8ffef9'}
+2024-12-03 10:55:26,422 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2024-12-03 10:55:26,422 INFO     [               work_main():362] [main] end work with client 1
+2024-12-03 10:55:27,703 INFO     [               work_main():205] [main] work with client 1
+2024-12-03 10:55:27,711 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2024-12-03 10:55:27,711 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2024-12-03 10:55:30,117 DEBUG    [               work_main():277] Exist 79143996967: {'existsWhatsapp': True}
+2024-12-03 10:55:30,854 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-616652d1-e62d-4ce4-81c6-7a67831d5aa5'}
+2024-12-03 10:55:30,854 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2024-12-03 10:55:30,854 INFO     [               work_main():362] [main] end work with client 1
+2024-12-03 10:55:31,738 INFO     [               work_main():205] [main] work with client 1
+2024-12-03 10:55:31,765 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2024-12-03 10:55:31,765 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2024-12-03 10:55:31,765 DEBUG    [               work_main():277] Exist 120363149016425667: {'existsWhatsapp': True}
+2024-12-03 10:55:32,621 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-1cbb64fe-df43-4e09-bf70-ca0bf150b9b4'}
+2024-12-03 10:55:32,621 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2024-12-03 10:55:32,621 INFO     [               work_main():362] [main] end work with client 1
+2024-12-03 11:05:34,774 INFO     [                startApi():47 ] Start API thread
+2024-12-03 11:05:34,775 INFO     [                  worker():710] Start worker thread
+2024-12-03 11:05:34,778 INFO     [               startMain():141] Start main sender thread
+2024-12-03 11:05:34,779 INFO     [               startAdds():171] Start adds sender thread
+2024-12-03 11:06:39,113 INFO     [               work_main():205] [main] work with client 1
+2024-12-03 11:06:39,118 DEBUG    [               work_main():251] Work with channel tg. Condition: 0
+2024-12-03 11:06:39,118 DEBUG    [               work_main():251] Work with channel wa. Condition: 1
+2024-12-03 11:06:39,764 DEBUG    [               work_main():276] Exist 79149706315: {'existsWhatsapp': True}
+2024-12-03 11:06:40,504 DEBUG    [               work_main():286] Send message wa. Result: {'idMessage': 'mqueue-id-aa703dc4-cd7b-446a-bc3c-0c5c755e8ef6'}
+2024-12-03 11:06:40,504 DEBUG    [               work_main():251] Work with channel sms. Condition: 2
+2024-12-03 11:06:40,504 INFO     [               work_main():360] [main] end work with client 1
+2024-12-03 11:06:49,159 INFO     [               work_main():205] [main] work with client 1
+2024-12-03 11:06:49,175 DEBUG    [               work_main():251] Work with channel tg. Condition: 0
+2024-12-03 11:06:49,176 DEBUG    [               work_main():251] Work with channel wa. Condition: 1
+2024-12-03 11:06:49,772 DEBUG    [               work_main():276] Exist 79149706315: {'existsWhatsapp': True}
+2024-12-03 11:06:50,466 DEBUG    [               work_main():286] Send message wa. Result: {'idMessage': 'mqueue-id-8f2f497e-3b1b-4894-bc02-87471059b332'}
+2024-12-03 11:06:50,466 DEBUG    [               work_main():251] Work with channel sms. Condition: 2
+2024-12-03 11:06:50,466 INFO     [               work_main():360] [main] end work with client 1
+2024-12-03 11:09:02,910 INFO     [                startApi():49 ] Start API thread
+2024-12-03 11:09:02,911 INFO     [                  worker():712] Start worker thread
+2024-12-03 11:09:02,911 INFO     [               startMain():143] Start main sender thread
+2024-12-03 11:09:02,912 INFO     [               startAdds():173] Start adds sender thread
+2024-12-03 11:09:16,999 INFO     [               work_main():207] [main] work with client 1
+2024-12-03 11:09:17,003 DEBUG    [               work_main():253] Work with channel tg. Condition: 0
+2024-12-03 11:09:17,003 DEBUG    [               work_main():253] Work with channel wa. Condition: 1
+2024-12-03 11:09:17,626 DEBUG    [               work_main():278] Exist 79149706315: {'existsWhatsapp': True}
+2024-12-03 11:09:18,328 DEBUG    [               work_main():288] Send message wa. Result: {'idMessage': 'mqueue-id-774241a6-b760-423c-bee3-c609aacf67c8'}
+2024-12-03 11:09:18,328 DEBUG    [               work_main():253] Work with channel sms. Condition: 2
+2024-12-03 11:09:18,328 INFO     [               work_main():362] [main] end work with client 1
+2024-12-03 11:11:03,454 INFO     [                startApi():48 ] Start API thread
+2024-12-03 11:11:03,455 INFO     [                  worker():711] Start worker thread
+2024-12-03 11:11:03,456 INFO     [               startMain():142] Start main sender thread
+2024-12-03 11:11:03,457 INFO     [               startAdds():172] Start adds sender thread
+2024-12-03 11:12:49,557 INFO     [                startApi():48 ] Start API thread
+2024-12-03 11:12:49,559 INFO     [                  worker():712] Start worker thread
+2024-12-03 11:12:49,560 INFO     [               startMain():142] Start main sender thread
+2024-12-03 11:12:49,561 INFO     [               startAdds():172] Start adds sender thread
+2024-12-03 11:12:57,606 INFO     [               work_main():207] [main] work with client 1
+2024-12-03 11:12:57,610 DEBUG    [               work_main():253] Work with channel tg. Condition: 0
+2024-12-03 11:12:57,610 DEBUG    [               work_main():253] Work with channel wa. Condition: 1
+2024-12-03 11:12:58,284 DEBUG    [               work_main():278] Exist 79149706315: {'existsWhatsapp': True}
+2024-12-03 11:12:58,995 DEBUG    [               work_main():288] Send message wa. Result: {'idMessage': 'mqueue-id-65027773-9f3c-4d09-ab37-5ea815af6524'}
+2024-12-03 11:12:58,995 DEBUG    [               work_main():253] Work with channel sms. Condition: 2
+2024-12-03 11:12:58,995 INFO     [               work_main():362] [main] end work with client 1
+2024-12-03 11:14:59,364 INFO     [                startApi():48 ] Start API thread
+2024-12-03 11:14:59,365 INFO     [                  worker():712] Start worker thread
+2024-12-03 11:14:59,366 INFO     [               startMain():142] Start main sender thread
+2024-12-03 11:14:59,367 INFO     [               startAdds():172] Start adds sender thread
+2024-12-03 11:15:35,584 INFO     [               work_adds():377] [adds] work with client 1
+2024-12-03 11:16:11,430 INFO     [                startApi():48 ] Start API thread
+2024-12-03 11:16:11,432 INFO     [                  worker():712] Start worker thread
+2024-12-03 11:16:11,433 INFO     [               startMain():142] Start main sender thread
+2024-12-03 11:16:11,434 INFO     [               startAdds():172] Start adds sender thread
+2024-12-03 11:16:11,444 INFO     [               work_adds():377] [adds] work with client 1
+2024-12-03 11:16:35,343 INFO     [                startApi():48 ] Start API thread
+2024-12-03 11:16:35,344 INFO     [                  worker():712] Start worker thread
+2024-12-03 11:16:35,345 INFO     [               startMain():142] Start main sender thread
+2024-12-03 11:16:35,346 INFO     [               startAdds():172] Start adds sender thread
+2024-12-03 11:16:35,355 INFO     [               work_adds():377] [adds] work with client 1
+2024-12-03 11:16:35,362 DEBUG    [               work_adds():423] Work with channel tg. Condition: 0
+2024-12-03 11:16:35,362 DEBUG    [               work_adds():423] Work with channel wa. Condition: 1
+2024-12-03 11:16:36,031 DEBUG    [               work_adds():448] Exist 79149706315: {'existsWhatsapp': True}
+2024-12-03 11:16:36,756 DEBUG    [               work_adds():458] Send message wa. Result: {'idMessage': 'mqueue-id-e5290141-9469-4c55-a312-dfc8acbfe101'}
+2024-12-03 11:16:36,757 DEBUG    [               work_adds():423] Work with channel sms. Condition: 2
+2024-12-03 11:16:36,757 INFO     [               work_adds():532] [adds] end work with client 1
+2024-12-03 11:17:03,707 INFO     [                startApi():48 ] Start API thread
+2024-12-03 11:17:03,708 INFO     [                  worker():711] Start worker thread
+2024-12-03 11:17:03,709 INFO     [               startMain():142] Start main sender thread
+2024-12-03 11:17:03,709 INFO     [               startAdds():172] Start adds sender thread
