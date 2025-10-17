@@ -317,10 +317,7 @@ class sender():
                                     if (kreds_sms):
                                         sms_sender = sms()
                                         
-                                        try:
-                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
-                                        except Exception as e:
-                                            send_sms = {"result": "unknown. Exception: {e}"}
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -336,10 +333,7 @@ class sender():
                                 case 2:
                                     if (not send_flag and kreds_sms):
                                         sms_sender = sms()
-                                        try:
-                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
-                                        except Exception as e:
-                                            send_sms = {"result": "unknown. Exception: {e}"}
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -493,10 +487,7 @@ class sender():
                                 case 1:
                                     if (kreds_sms):
                                         sms_sender = sms()
-                                        try:
-                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
-                                        except Exception as e:
-                                            send_sms = {"result": "unknown. Exception: {e}"}
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -512,10 +503,7 @@ class sender():
                                 case 2:
                                     if (not send_flag and kreds_sms):
                                         sms_sender = sms()
-                                        try:
-                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
-                                        except Exception as e:
-                                            send_sms = {"result": "unknown. Exception: {e}"}
+                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
