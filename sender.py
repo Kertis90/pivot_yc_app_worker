@@ -317,7 +317,10 @@ class sender():
                                     if (kreds_sms):
                                         sms_sender = sms()
                                         
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -333,7 +336,10 @@ class sender():
                                 case 2:
                                     if (not send_flag and kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -487,7 +493,10 @@ class sender():
                                 case 1:
                                     if (kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -503,7 +512,10 @@ class sender():
                                 case 2:
                                     if (not send_flag and kreds_sms):
                                         sms_sender = sms()
-                                        send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        try:
+                                            send_sms = await sms_sender.sendOne(message['phone'], message['message'])
+                                        except Exception as e:
+                                            send_sms = {"result": "unknown. Exception: {e}"}
                                         self.logger.debug(f"Send message {key}. Result: {send_sms}")
                                         if ("idMessage" in send_sms):
                                                 if (not already_send):
@@ -1013,21 +1025,21 @@ if __name__=='__main__':
     config = configparser.ConfigParser()
     config.read("settings.ini")
     loop = asyncio.get_event_loop()
-    sender = sender()
+    sender_all = sender()
 
-    loop.create_task(sender.worker(), name=f"WORKER")
+    loop.create_task(sender_all.worker(), name=f"WORKER")
 
     if (int(config['application']['database_workers']) > 0):
-        loop.create_task(sender.startMain(), name=f"main_sender")
-        loop.create_task(sender.startAdds(), name=f"adds_sender")
+        loop.create_task(sender_all.startMain(), name=f"main_sender")
+        loop.create_task(sender_all.startAdds(), name=f"adds_sender")
 
     # Запуск воркеров main для работы с pulsar
     for i in range(int (config['application']['count_pulsar_main_workers'])):
-        loop.create_task(sender.startMain_pulsar(i), name=f"{i}_main_sender_pulsar")
+        loop.create_task(sender_all.startMain_pulsar(i), name=f"{i}_main_sender_pulsar")
 
     # Запуск воркеров adds для работы с pulsar
     for i in range(int (config['application']['count_pulsar_adds_workers'])):
-        loop.create_task(sender.startAdds_pulsar(i), name=f"{i}_adds_sender_pulsar")
+        loop.create_task(sender_all.startAdds_pulsar(i), name=f"{i}_adds_sender_pulsar")
 
-    loop.create_task(sender.startApi(loop = loop), name="API")
+    loop.create_task(sender_all.startApi(loop = loop), name="API")
     loop.run_forever()

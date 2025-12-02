@@ -137905,3 +137905,121 @@
 2024-12-03 11:17:03,708 INFO     [                  worker():711] Start worker thread
 2024-12-03 11:17:03,709 INFO     [               startMain():142] Start main sender thread
 2024-12-03 11:17:03,709 INFO     [               startAdds():172] Start adds sender thread
+2025-12-02 13:19:58,053 INFO     [                startApi():48 ] Start API thread
+2025-12-02 13:19:58,055 INFO     [                  worker():728] Start worker thread
+2025-12-02 13:19:58,055 INFO     [               startMain():142] Start main sender thread
+2025-12-02 13:19:58,056 INFO     [               startAdds():172] Start adds sender thread
+2025-12-02 14:02:31,458 INFO     [                  worker():736] Start worker thread
+2025-12-02 14:02:31,458 INFO     [               startMain():142] Start main sender thread
+2025-12-02 14:02:31,458 INFO     [               startMain():145] Start main connect to db
+2025-12-02 14:02:31,474 INFO     [               startAdds():177] Start adds sender thread
+2025-12-02 14:03:08,565 INFO     [                  worker():736] Start worker thread
+2025-12-02 14:03:08,565 INFO     [               startMain():142] Start main sender thread
+2025-12-02 14:03:08,565 INFO     [               startMain():145] Start main connect to db
+2025-12-02 14:03:08,565 INFO     [               startAdds():177] Start adds sender thread
+2025-12-02 14:04:27,540 INFO     [                  worker():736] Start worker thread
+2025-12-02 14:04:27,540 INFO     [               startMain():142] Start main sender thread
+2025-12-02 14:04:27,540 INFO     [               startMain():145] Start main connect to db
+2025-12-02 14:04:27,540 INFO     [               startAdds():177] Start adds sender thread
+2025-12-02 14:11:11,175 INFO     [                startApi():48 ] Start API thread
+2025-12-02 14:11:11,177 INFO     [                  worker():724] Start worker thread
+2025-12-02 14:11:11,177 INFO     [               startMain():142] Start main sender thread
+2025-12-02 14:11:11,178 INFO     [               startAdds():172] Start adds sender thread
+2025-12-02 14:11:47,365 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:11:47,382 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:11:47,383 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:11:48,078 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:11:48,824 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-2f404747-0eaa-444d-9a0b-07fe9794f5c4'}
+2025-12-02 14:11:48,824 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:11:48,824 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:14:17,846 INFO     [                startApi():48 ] Start API thread
+2025-12-02 14:14:17,846 INFO     [                  worker():724] Start worker thread
+2025-12-02 14:14:17,846 INFO     [               startMain():142] Start main sender thread
+2025-12-02 14:14:17,846 INFO     [               startAdds():172] Start adds sender thread
+2025-12-02 14:14:37,982 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:14:37,982 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:14:37,982 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:14:38,621 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:14:39,354 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-41dbbba8-798e-4540-a5c5-f137166dbc25'}
+2025-12-02 14:14:39,354 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:14:39,354 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:14:39,998 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:14:40,002 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:14:40,002 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:14:42,557 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:14:43,306 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-fcee05aa-1a42-44ef-9579-8e61d4ef0b3e'}
+2025-12-02 14:14:43,306 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:14:43,306 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:14:44,025 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:14:44,028 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:14:44,028 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:14:46,383 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:14:47,154 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-c8f21b10-cc48-4405-8d3a-3399502ab1c9'}
+2025-12-02 14:14:47,154 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:14:47,154 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:23:51,233 INFO     [                startApi():48 ] Start API thread
+2025-12-02 14:23:51,234 INFO     [                  worker():724] Start worker thread
+2025-12-02 14:23:51,235 INFO     [               startMain():142] Start main sender thread
+2025-12-02 14:23:51,236 INFO     [               startAdds():172] Start adds sender thread
+2025-12-02 14:24:03,326 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:24:03,326 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:24:03,326 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:24:04,003 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:24:04,762 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-241b1703-532b-435c-901a-bff2afe9a57d'}
+2025-12-02 14:24:04,762 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:24:04,762 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:24:05,341 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:24:05,344 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:24:05,344 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:24:06,496 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:24:07,206 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-f63d9c7b-1d70-4aaf-a641-ec1bd43b6658'}
+2025-12-02 14:24:07,206 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:24:07,206 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:26:56,104 INFO     [               work_main():206] [main] work with client 1
+2025-12-02 14:26:56,104 DEBUG    [               work_main():252] Work with channel tg. Condition: 0
+2025-12-02 14:26:56,104 DEBUG    [               work_main():252] Work with channel wa. Condition: 1
+2025-12-02 14:26:56,823 DEBUG    [               work_main():277] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:26:57,545 DEBUG    [               work_main():287] Send message wa. Result: {'idMessage': 'mqueue-id-321bbfa8-53a4-4082-974f-f9ff27f9f404'}
+2025-12-02 14:26:57,545 DEBUG    [               work_main():252] Work with channel sms. Condition: 2
+2025-12-02 14:26:57,545 INFO     [               work_main():368] [main] end work with client 1
+2025-12-02 14:42:39,843 INFO     [               startMain():34 ] Start main sender thread
+2025-12-02 14:42:39,843 INFO     [               startAdds():64 ] Start adds sender thread
+2025-12-02 14:43:32,272 INFO     [               startMain():34 ] Start main sender thread
+2025-12-02 14:43:32,274 INFO     [               startAdds():64 ] Start adds sender thread
+2025-12-02 14:43:46,349 INFO     [               work_main():98 ] [main] work with client 1
+2025-12-02 14:44:45,784 INFO     [               startMain():34 ] Start main sender thread
+2025-12-02 14:44:45,784 INFO     [               startAdds():64 ] Start adds sender thread
+2025-12-02 14:44:45,802 INFO     [               work_main():98 ] [main] work with client 1
+2025-12-02 14:44:45,802 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2025-12-02 14:44:45,802 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2025-12-02 14:44:46,456 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:44:47,201 DEBUG    [               work_main():180] Send message wa. Result: {'idMessage': 'mqueue-id-2f8b8543-4e19-4062-ab5d-cc7ca8ca1eae'}
+2025-12-02 14:44:47,201 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2025-12-02 14:44:47,201 INFO     [               work_main():255] [main] end work with client 1
+2025-12-02 14:44:55,855 INFO     [               work_main():98 ] [main] work with client 1
+2025-12-02 14:44:55,860 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2025-12-02 14:44:55,860 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2025-12-02 14:44:56,466 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:44:57,210 DEBUG    [               work_main():180] Send message wa. Result: {'idMessage': 'mqueue-id-020eeb3b-3f8a-411f-b6db-12efc459cfb6'}
+2025-12-02 14:44:57,210 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2025-12-02 14:44:57,210 INFO     [               work_main():255] [main] end work with client 1
+2025-12-02 14:45:21,061 INFO     [               startMain():34 ] Start main sender thread
+2025-12-02 14:45:21,061 INFO     [               startAdds():64 ] Start adds sender thread
+2025-12-02 14:45:27,105 INFO     [               work_main():98 ] [main] work with client 1
+2025-12-02 14:45:27,110 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2025-12-02 14:45:27,110 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2025-12-02 14:45:27,752 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:45:28,496 DEBUG    [               work_main():180] Send message wa. Result: {'idMessage': 'mqueue-id-e7ce5217-138d-438a-ada5-33f39b5bde32'}
+2025-12-02 14:45:28,496 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2025-12-02 14:45:28,496 INFO     [               work_main():255] [main] end work with client 1
+2025-12-02 14:48:14,200 INFO     [               startMain():34 ] Start main sender thread
+2025-12-02 14:48:14,200 INFO     [               startAdds():64 ] Start adds sender thread
+2025-12-02 14:48:24,259 INFO     [               work_main():98 ] [main] work with client 1
+2025-12-02 14:48:24,263 DEBUG    [               work_main():145] Work with channel tg. Condition: 0
+2025-12-02 14:48:24,264 DEBUG    [               work_main():145] Work with channel wa. Condition: 1
+2025-12-02 14:48:24,901 DEBUG    [               work_main():170] Exist 79149706315: {'existsWhatsapp': True}
+2025-12-02 14:48:25,651 DEBUG    [               work_main():180] Send message wa. Result: {'idMessage': 'mqueue-id-785551f5-0c3f-4be9-9037-a4ec6a4003c7'}
+2025-12-02 14:48:25,651 DEBUG    [               work_main():145] Work with channel sms. Condition: 2
+2025-12-02 14:48:25,651 INFO     [               work_main():255] [main] end work with client 1
+2025-12-02 15:45:49,214 INFO     [               startMain():35 ] Start main sender thread
+2025-12-02 15:45:49,228 INFO     [               startAdds():65 ] Start adds sender thread

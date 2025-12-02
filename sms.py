@@ -1,5 +1,5 @@
 import xml.etree.ElementTree as et
-import requests
+import aiohttp
 import configparser
 import random
 import time
@@ -52,7 +52,18 @@ class sms():
             'smscontent': str(msg),
             'send': 'Send'
         }
-        requests.post(url, data=data, auth=(self.uname, self.pwd), timeout=2)
+        # requests.post(url, data=data, auth=(self.uname, self.pwd), timeout=2)
+        async with aiohttp.ClientSession() as session:
+            try:
+                async with session.post(
+                    url=url,
+                    data=data,
+                    auth=aiohttp.BasicAuth(self.uname, self.pwd),
+                    timeout=aiohttp.ClientTimeout(total=2)
+                ) as response:
+                    ...
+            except Exception as e:
+                ...
 
         return {"error": False, "idMessage": f"{line}_{rand}", "msg": "Send in progress"}
     
