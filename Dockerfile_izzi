@@ -5,5 +5,5 @@ RUN pip3.11 install --trusted-host pypi.python.org \
         aiohttp \
         pymysql \
         configparser
-COPY m1_yc/ .
+COPY . .
 CMD ["python", "sender.py"]
